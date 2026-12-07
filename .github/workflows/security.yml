@@ -11,17 +11,16 @@ permissions:
   contents: read
 
 jobs:
-  codeql:
+  # CodeQL exige GitHub Advanced Security em repositório privado; Semgrep OSS roda sem isso.
+  semgrep:
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      security-events: write
     steps:
       - uses: actions/checkout@v4
-      - uses: github/codeql-action/init@v3
+      - uses: actions/setup-python@v5
         with:
-          languages: javascript-typescript
-      - uses: github/codeql-action/analyze@v3
+          python-version: "3.12"
+      - run: pip install semgrep
+      - run: semgrep scan --config p/javascript --config p/react --error --metrics off src
 
   npm-audit:
     runs-on: ubuntu-latest

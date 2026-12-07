@@ -3,48 +3,41 @@ import { cn } from "@/lib/utils";
 import { useTranslation } from "react-i18next";
 
 const skills = [
-  // Data Science & AI
-  { name: "Python", category: "Data Science & AI" },
-  { name: "Machine Learning / AI", category: "Data Science & AI" },
-  { name: "Pandas", category: "Data Science & AI" },
-  { name: "Scikit-learn", category: "Data Science & AI" },
-  { name: "PyTorch", category: "Data Science & AI" },
+  { name: "Python", category: "data" },
+  { name: "SQL", category: "data" },
+  { name: "AWS S3", category: "data" },
+  { name: "AWS Athena", category: "data" },
+  { name: "AWS Lake Formation", category: "data" },
+  { name: "AWS Glue", category: "data" },
+  { name: "AWS Lambda", category: "data" },
+  { name: "AWS EventBridge", category: "data" },
+  { name: "AWS SQS/SNS", category: "data" },
+  { name: "CloudWatch", category: "data" },
+  { name: "ETL/ELT", category: "data" },
+  { name: "PostgreSQL", category: "data" },
+  { name: "MySQL", category: "data" },
 
-  // Backend Development
-  { name: "Java", category: "Backend Development" },
-  { name: "SpringBoot", category: "Backend Development" },
-  { name: "Django", category: "Backend Development" },
-  { name: "RESTful APIs", category: "Backend Development" },
-  { name: "Node.js", category: "Backend Development" },
-  { name: "Git/GitHub", category: "Backend Development"},
+  { name: "FastAPI", category: "backend" },
+  { name: "Java", category: "backend" },
+  { name: "Spring Boot", category: "backend" },
+  { name: "Django", category: "backend" },
+  { name: "Apache Kafka", category: "backend" },
+  { name: "Docker", category: "backend" },
+  { name: "Kubernetes", category: "backend" },
+  { name: "pytest / JUnit", category: "backend" },
+  { name: "Git", category: "backend" },
 
-  // Databases
-  { name: "AWS Athena", category: "Data Science & AI" },
-  { name: "PostgreSQL", category: "Data Science & AI" },
-  { name: "MySQL", category: "Data Science & AI" },
+  { name: "React", category: "frontend" },
+  { name: "JavaScript", category: "frontend" },
+  { name: "HTML / CSS", category: "frontend" },
 
-  // Automation & Cloud
-  { name: "Docker", category: "Automation & Cloud" },
-  {name: "AWS Lambda", category: "Automation & Cloud" },
-  { name: "AWS API Gateway", category: "Automation & Cloud" },
-  { name: "Power Automate", category: "Automation & Cloud" },
-
-  // Frontend Development
-  { name: "HTML", category: "Frontend Development" },
-  { name: "CSS", category: "Frontend Development" },
-  { name: "JavaScript", category: "Frontend Development" },
-  { name: "React", category: "Frontend Development" },
-
+  { name: "scikit-learn", category: "ml" },
+  { name: "Pandas", category: "ml" },
+  { name: "PyTorch", category: "ml" },
+  { name: "LightGBM / XGBoost", category: "ml" },
 ];
 
-// Your categories
-const categories = [
-  "all",
-  "Data Science & AI",
-  "Backend Development",
-  "Frontend Development",
-  "Automation & Cloud",
-];
+const categories = ["all", "data", "backend", "frontend", "ml"];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("all");
@@ -58,7 +51,7 @@ export const SkillsSection = () => {
     <section id="skills" className="py-24 px-4 relative bg-secondary/30">
       <div className="container mx-auto max-w-5xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-          {t('mySkills').split(' ')[0]} <span className="text-primary"> {t('mySkills').split(' ')[1]}</span>
+          <span className="text-primary">{t('mySkills')}</span>
         </h2>
 
         <div className="flex flex-wrap justify-center gap-4 mb-12">
@@ -67,13 +60,13 @@ export const SkillsSection = () => {
               key={key}
               onClick={() => setActiveCategory(category)}
               className={cn(
-                "px-5 py-2 rounded-full transition-colors duration-300 capitalize",
+                "px-5 py-2 rounded-full transition-colors duration-300",
                 activeCategory === category
                   ? "bg-primary text-primary-foreground"
                   : "bg-secondary/70 text-foreground hover:bg-secondary"
               )}
             >
-              {category}
+              {t(`skillCategories.${category}`)}
             </button>
           ))}
         </div>

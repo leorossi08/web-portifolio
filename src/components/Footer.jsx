@@ -1,12 +1,14 @@
 import { ArrowUp } from "lucide-react";
+import { useTranslation } from "react-i18next";
 
 export const Footer = () => {
+  const { t } = useTranslation();
   return (
     <footer className="py-12 px-4 bg-card relative border-t border-border mt-12 pt-8 flex flex-wrap justify-between items-center">
       {" "}
       <p className="text-sm text-muted-foreground">
         {" "}
-        &copy; {new Date().getFullYear()} Léo Rossi. Computer Engineering Student at UFSCar
+        &copy; {new Date().getFullYear()} Léo Rossi. {t('footer')}
       </p>
       <a
         href="#hero"

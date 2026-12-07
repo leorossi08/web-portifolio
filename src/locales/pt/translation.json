@@ -2,75 +2,107 @@
   "greeting": "Olá, eu sou",
   "name": "Leonardo",
   "lastName": "Rossi",
-  "description": "Sou estudante de Engenharia da Computação na UFSCar e apaixonado por desenvolvimento de software, automação e ciência de dados. Aplico minhas habilidades em engenharia de software e na resolução de desafios complexos do mundo real, especialmente sob a perspectiva de Ciência de Dados. Minha ambição e vontade de aprender me levam a abraçar novas tecnologias e desafios onde posso contribuir e crescer. Confira alguns dos meus trabalhos!",
-  "viewWork": "Veja Meus Trabalhos",
+  "role": "Engenheiro de Dados e Software",
+  "stackLine": "Python · SQL · AWS",
+  "description": "Engenheiro de Computação formado pela UFSCar (dez. 2026). No BTG Pactual, desenvolvo pipelines de dados e serviços em Python e SQL na AWS.",
+  "openToWork": "Aberto a vagas de engenharia de dados e de software.",
+  "viewWork": "Ver projetos",
   "scroll": "Role para baixo",
+  "stats": [
+    { "value": "9 → <3 min", "label": "tempo dos fluxos de dados no BTG, redução de 67%" },
+    { "value": "~90 h/mês", "label": "de conferência manual a menos por usuário na plataforma de conciliação" },
+    { "value": "R² > 0,95", "label": "nos modelos de detecção de anomalias da Hyundai" },
+    { "value": "53% → 73%", "label": "recall de fraude no caso ATF, em validação fora do tempo" }
+  ],
   "aboutMe": "Sobre Mim",
-  "aboutTitle": "Um Pouco da Minha Jornada",
-  "aboutBio1": "Construí minha base profissional na Cati Jr., liderando projetos de software com metodologias ágeis, desde o contato com o cliente até o desenvolvimento final. Essa experiência foi muito gratificante, pois contribuí para projetos que representaram até 35% da receita da empresa. A partir disso, meu foco evoluiu para a ciência de dados. Aprofundei essa paixão em um grupo de estudos de ciência de dados na UFSCar focado em PNL e como pesquisador em iniciação científica na USP, onde apliquei análise de dados para prever necessidades estruturais em túneis.",
-  "aboutBio2": "Essa jornada culminou em um estágio de verão na equipe de Inovação da Smart Factory da Hyundai. Nesse ambiente dinâmico, não apenas apliquei minhas habilidades técnicas desenvolvendo modelos preditivos de IA e Machine Learning para detecção de anomalias, mas também aprimorei habilidades interpessoais cruciais, como falar em público e trabalhar em equipe. Agora, como estagiário no time de Automação do BTG Pactual, desenvolvo projetos de ganho de eficiência nos processos do banco, assumindo responsabilidades, enquanto desenvolvo minhas habilidades em novas tecnologias.",
-  "getInTouch": "Entre em Contato",
-  "downloadCv": "Baixar Currículo",
-  "softwareEngineering": "Engenharia de Software",
-  "softwareEngineeringDesc": "Especializado em desenvolvimento full-stack, construo soluções de software escaláveis e eficientes usando Java (SpringBoot), Python (Django), React e bancos de dados como PostgreSQL e MySQL.",
-  "dataIntelligence": "Ciência de Dados",
-  "dataIntelligenceDesc": "Eu extraio insights estratégicos de dados usando Machine Learning e IA. Minha experiência inclui Python, Pandas, Scikit-learn e PyTorch para construir modelos preditivos e soluções orientadas a dados.",
-  "productLeadership": "Liderança de Produto",
-  "productLeadershipDesc": "Como Product Owner, guio projetos ágeis do conceito à conclusão. Gerencio todo o ciclo de vida do produto, desde o relacionamento com o cliente e levantamento de requisitos até o desenvolvimento e a entrega, garantindo resultados de alto impacto.",
-  "mySkills": "Minhas Habilidades",
-  "featuredProjects": "Algumas Experiências",
-  "projectsDescription": "Aqui estão alguns dos projetos e experiências profissionais que moldaram minhas habilidades.",
+  "aboutTitle": "O que eu faço hoje",
+  "aboutBio1": "No BTG Pactual, desenvolvo pipelines diários na AWS (EventBridge, Lambda, S3, Athena, Lake Formation e Glue) que entregam dados estruturados para as áreas de análise. Os arquivos brutos ficam no S3 para reprocessamento e auditoria. Também escrevo serviços internos em Python (FastAPI) e React, com PostgreSQL, MySQL e filas SQS/SNS, e acompanho falhas e métricas em produção pelo CloudWatch.",
+  "aboutBio2": "Antes disso, fiz estágio na Hyundai, em Smart Factory Innovation, tratando dados de sensores e treinando modelos de detecção de anomalias. Na Cati Jr., a empresa júnior da UFSCar, fui Product Owner e liderei projetos, do contato com o cliente ao cronograma de entregas. Me formo em Engenharia de Computação na UFSCar em dezembro de 2026.",
+  "getInTouch": "Entre em contato",
+  "downloadCv": "Baixar currículo",
+  "dataEngineering": "Engenharia de dados",
+  "dataEngineeringDesc": "Pipelines com EventBridge, Lambda, S3, Athena, Lake Formation e Glue. Consultas SQL particionadas e rotinas Python em paralelo.",
+  "softwareEngineering": "Desenvolvimento de software",
+  "softwareEngineeringDesc": "Serviços em Python (FastAPI) e Java (Spring Boot), front-end em React, PostgreSQL e MySQL, mensageria com Kafka e SQS/SNS.",
+  "productLeadership": "Produto e projetos",
+  "productLeadershipDesc": "Como Product Owner na Cati Jr., levantei requisitos com clientes, defini escopo e acompanhei o cronograma dos times.",
+  "timelineTitle": "Trajetória",
+  "timeline": [
+    { "date": "", "title": "BTG Pactual", "role": "Engenheiro de Software e Dados", "text": "Pipelines na AWS, serviços FastAPI e React, monitoramento no CloudWatch." },
+    { "date": "Dez. 2026", "title": "UFSCar", "role": "Engenharia de Computação", "text": "Formatura. TCC sobre manutenção preditiva com o conjunto NASA C-MAPSS." },
+    { "date": "Jan. – Fev. 2025", "title": "Hyundai Motor Brasil", "role": "Cientista de Dados, estágio em Smart Factory Innovation", "text": "Dados de sensores industriais e detecção de anomalias." },
+    { "date": "Out. 2022 – Mai. 2024", "title": "Cati Jr. – UFSCar", "role": "Product Owner e líder de projetos", "text": "Requisitos, escopo, contratos e cronograma de entregas." }
+  ],
+  "mySkills": "Habilidades",
+  "skillCategories": {
+    "all": "Todas",
+    "data": "Dados e cloud",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "ml": "Machine learning"
+  },
+  "featuredProjects": "Projetos",
+  "projectsDescription": "Projetos de dados e software, com o código no GitHub quando é público.",
+  "featuredLabel": "Em destaque",
+  "otherProjectsTitle": "Outros projetos",
   "projectList": [
     {
-      "id": 1,
-      "title": "Hyundai - Smart Factory Innovation",
-      "description": "Desenvolvi modelos preditivos de Machine Learning para detecção de anomalias, contribuindo para a manutenção preditiva.",
-      "tags": ["Python", "Machine Learning", "Scikit-learn", "IA"]
+      "title": "Detecção de fraude em tempo real (caso ATF)",
+      "description": "Caso técnico com 523 mil transações sintéticas de 2025. O score legado tinha correlação de −0,003 com fraude. Comparei 8 modelos com validação walk-forward (LightGBM, ROC-AUC 0,985) e servi o modelo em um pipeline Kafka com Spring Boot, FastAPI e dashboard em React. A política de bloqueio mais 2FA subiu o recall de 53% para 73%.",
+      "tags": ["Python", "LightGBM", "Kafka", "Spring Boot", "FastAPI", "React", "PostgreSQL"]
     },
     {
-      "id": 2,
-      "title": "Análise do Campeonato Brasileiro",
-      "description": "Dashboard interativo visualizando posse de bola, passes e contra-ataques do Campeonato Brasileiro.",
-      "tags": ["Python", "Pandas", "Streamlit", "Data Viz"]
+      "title": "Sistema de classificação de fraude assíncrono",
+      "description": "O gateway (Spring Boot) recebe a transação, devolve um ID e publica no Kafka. O analisador chama a API de inferência em FastAPI, com retentativas e Dead-Letter Topic, e o status fica no PostgreSQL. Sobe com docker compose.",
+      "tags": ["Java", "Spring Boot", "Kafka", "FastAPI", "PostgreSQL", "Docker"]
     },
     {
-      "id": 3,
-      "title": "Cati Jr. - Liderança de Projetos",
-      "description": "Experiência na liderança de projetos com metodologias ágeis, com atuação direta no relacionamento com clientes, levantamento e documentação de requisitos.",
-      "tags": ["Métodos Ágeis", "Gestão", "Product Owner"]
+      "title": "Manutenção preditiva de turbofans (TCC)",
+      "description": "Detecta anomalias sem usar o rótulo de falha, prevê a vida útil restante (RUL) nos dados NASA C-MAPSS e converte a previsão em alertas de manutenção com incerteza calibrada. Os resultados foram publicados em um site de painéis interativos.",
+      "tags": ["Python", "PyTorch", "scikit-learn", "Plotly"]
     },
     {
-      "id": 4,
-      "title": "Simulação de CRUD da BlockBuster",
-      "description": "Uma aplicação CRUD simulada para um serviço de locação de filmes, demonstrando habilidades de desenvolvimento full-stack.",
-      "tags": ["Java", "SpringBoot", "HTML", "CSS", "MySQL", "API"]
+      "title": "Pipeline serverless de ingestão e governança na AWS",
+      "description": "Coleta dados de APIs, salva a camada bruta no S3, aplica validações e cataloga as tabelas no Athena, com controle de acesso pelo Lake Formation.",
+      "tags": ["Python", "SQL", "S3", "Lambda", "EventBridge", "Athena", "Lake Formation"]
     },
     {
-      "id": 5,
-      "title": "Rossi Tecnologia em Podas",
-      "description": "Desenvolvimento Web para uma empresa familiar, apresentando serviços e produtos e integração de API para recebimento de emails.",
-      "image": "/projects/project5.jpg",
-      "tags": ["HTML", "CSS", "API", "JavaScript"]
+      "title": "Plataforma de integração e conciliação operacional",
+      "description": "Aplicação interna que cruza dados de mercado com registros operacionais no MySQL e no S3. Substituiu conferências manuais e economiza cerca de 90 horas por mês por usuário.",
+      "tags": ["Python", "FastAPI", "React", "MySQL", "S3", "Docker", "Kubernetes"]
     },
     {
-      "id": 6,
-      "title": "Site de Portfólio",
-      "description": "Literalmente o site que você está vendo agora, construído com React e Tailwind CSS.",
-      "image": "/projects/project6.png",
-      "tags": ["React", "CSS", "JavaScript"],
-      "githubUrl": "https://github.com/leorossi08/web-portifolio"
-    },
-    {
-      "id": 7,
-      "title": "BTG Pactual - Automation Intern",
-      "description": "Atuando na automação de processos e no desenvolvimento de soluções para otimização da eficiência operacional.",
-      "image": "/projects/project7.png",
-      "tags": ["AWS Lambda", "API Gateway", "Glue", "Power Automate", "Rest API", "Python"]
+      "title": "Quest Board (desafio técnico da Taqtile)",
+      "description": "Aplicação full-stack em FastAPI e React: dificuldade e edição de quests, barra de XP, exclusão lógica, busca, tags, arrastar e soltar, testes end-to-end e CI no GitHub Actions.",
+      "tags": ["Python", "FastAPI", "React", "PostgreSQL", "GitHub Actions"]
     }
   ],
-  "checkGithub": "Veja meu Github",
+  "otherProjects": [
+    {
+      "title": "Análise do Campeonato Brasileiro",
+      "description": "Dashboard com posse de bola, passes e contra-ataques.",
+      "tags": ["Python", "Pandas", "Streamlit"]
+    },
+    {
+      "title": "Simulação de CRUD da BlockBuster",
+      "description": "CRUD de locação de filmes com API REST.",
+      "tags": ["Java", "Spring Boot", "MySQL"]
+    },
+    {
+      "title": "Rossi Tecnologia em Podas",
+      "description": "Site de uma empresa familiar, com envio de e-mails por API.",
+      "tags": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "title": "Este portfólio",
+      "description": "React, Tailwind CSS e i18n em português e inglês.",
+      "tags": ["React", "Tailwind CSS", "Vite"]
+    }
+  ],
+  "checkGithub": "Ver o GitHub",
   "contactTitle": "Entre em Contato",
-  "contactDescription": "Tem um projeto em mente ou quer colaborar? Sinta-se à vontade para entrar em contato. Estou sempre aberto a discutir novas oportunidades.",
+  "contactDescription": "Tem uma vaga ou um projeto em mente? Me escreva por e-mail, LinkedIn ou WhatsApp.",
+  "footer": "Engenheiro de Dados e Software. UFSCar, Engenharia de Computação.",
   "nav": {
     "home": "Início",
     "about": "Sobre",

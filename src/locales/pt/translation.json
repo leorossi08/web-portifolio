@@ -17,7 +17,7 @@
   "aboutMe": "Sobre Mim",
   "aboutTitle": "O que eu faço hoje",
   "aboutBio1": "No BTG Pactual, desenvolvo pipelines diários na AWS (EventBridge, Lambda, S3, Athena, Lake Formation e Glue) que entregam dados estruturados para as áreas de análise. Os arquivos brutos ficam no S3 para reprocessamento e auditoria. Também escrevo serviços internos em Python (FastAPI) e React, com PostgreSQL, MySQL e filas SQS/SNS, e acompanho falhas e métricas em produção pelo CloudWatch.",
-  "aboutBio2": "Antes disso, fiz estágio na Hyundai, em Smart Factory Innovation, tratando dados de sensores e treinando modelos de detecção de anomalias. Na Cati Jr., a empresa júnior da UFSCar, fui Product Owner e liderei projetos, do contato com o cliente ao cronograma de entregas. Me formo em Engenharia de Computação na UFSCar em dezembro de 2026.",
+  "aboutBio2": "Antes disso, fiz estágio na Hyundai, em Smart Factory Innovation, tratando dados de sensores e treinando modelos de detecção de anomalias. Na Cati Jr., a empresa júnior da UFSCar, fui Product Owner e liderei projetos, do contato com o cliente ao cronograma de entregas. Sou formado em Engenharia de Computação pela UFSCar (dez. 2026).",
   "getInTouch": "Entre em contato",
   "downloadCv": "Baixar currículo",
   "dataEngineering": "Engenharia de dados",
@@ -28,7 +28,7 @@
   "productLeadershipDesc": "Como Product Owner na Cati Jr., levantei requisitos com clientes, defini escopo e acompanhei o cronograma dos times.",
   "timelineTitle": "Trajetória",
   "timeline": [
-    { "date": "", "title": "BTG Pactual", "role": "Engenheiro de Software e Dados", "text": "Pipelines na AWS, serviços FastAPI e React, monitoramento no CloudWatch." },
+    { "date": "Atual", "title": "BTG Pactual", "role": "Engenheiro de Software e Dados", "text": "Pipelines na AWS, serviços FastAPI e React, monitoramento no CloudWatch." },
     { "date": "Dez. 2026", "title": "UFSCar", "role": "Engenharia de Computação", "text": "Formatura. TCC sobre manutenção preditiva com o conjunto NASA C-MAPSS." },
     { "date": "Jan. – Fev. 2025", "title": "Hyundai Motor Brasil", "role": "Cientista de Dados, estágio em Smart Factory Innovation", "text": "Dados de sensores industriais e detecção de anomalias." },
     { "date": "Out. 2022 – Mai. 2024", "title": "Cati Jr. – UFSCar", "role": "Product Owner e líder de projetos", "text": "Requisitos, escopo, contratos e cronograma de entregas." }

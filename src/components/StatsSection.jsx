@@ -11,6 +11,7 @@ export const StatsSection = () => {
         {stats.map((stat, i) => (
           <div key={i} className="stats-card">
             <p className="stats-value">{stat.value}</p>
+            {stat.before && <p className="stats-before">{stat.before}</p>}
             <p className="stats-label">{stat.label}</p>
           </div>
         ))}

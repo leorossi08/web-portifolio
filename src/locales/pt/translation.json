@@ -14,10 +14,10 @@
   "viewWork": "Ver projetos",
   "scroll": "Role para baixo",
   "stats": [
-    { "value": "9 → <3 min", "label": "tempo dos fluxos de dados no BTG, redução de 67%" },
+    { "value": "<3 min", "before": "antes: 9 min", "label": "tempo dos fluxos de dados no BTG, redução de 67%" },
     { "value": "~90 h/mês", "label": "de conferência manual a menos por usuário na plataforma de conciliação" },
     { "value": "R² > 0,95", "label": "nos modelos de detecção de anomalias da Hyundai" },
-    { "value": "53% → 73%", "label": "recall de fraude no caso ATF, em validação fora do tempo" }
+    { "value": "73%", "before": "antes: 53%", "label": "recall de fraude no caso ATF, em validação fora do tempo" }
   ],
   "aboutMe": "Sobre Mim",
   "aboutTitle": "Minha experiência",

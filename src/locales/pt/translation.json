@@ -6,6 +6,9 @@
   "stackLine": "Python · SQL · AWS",
   "description": "Engenheiro de Computação formado pela UFSCar (dez. 2026). No BTG Pactual, desenvolvi pipelines de dados e serviços em Python e SQL na AWS.",
   "openToWork": "Aberto a vagas de engenharia de dados e de software.",
+  "citizenshipLabel": "Nacionalidades:",
+  "citizenshipBr": "Brasil",
+  "citizenshipEu": "UE (Italiana)",
   "viewWork": "Ver projetos",
   "scroll": "Role para baixo",
   "stats": [
@@ -24,6 +27,8 @@
   "dataEngineeringDesc": "Pipelines com EventBridge, Lambda, S3, Athena, Lake Formation e Glue. Consultas SQL particionadas e rotinas Python em paralelo.",
   "softwareEngineering": "Desenvolvimento de software",
   "softwareEngineeringDesc": "Serviços em Python (FastAPI) e Java (Spring Boot), front-end em React, PostgreSQL e MySQL, mensageria com Kafka e SQS/SNS.",
+  "machineLearningAi": "Machine Learning & AI",
+  "machineLearningAiDesc": "Detecção de anomalias com dados industriais na Hyundai, manutenção preditiva com NASA C-MAPSS e modelos de detecção de fraude usando PyTorch, scikit-learn e LightGBM.",
   "productLeadership": "Produto e projetos",
   "productLeadershipDesc": "Como Product Owner na Cati Jr., levantei requisitos com clientes, defini escopo e acompanhei o cronograma dos times.",
   "timelineTitle": "Trajetória",
@@ -51,11 +56,6 @@
       "tags": ["Python", "LightGBM", "Kafka", "Spring Boot", "FastAPI", "React", "PostgreSQL"]
     },
     {
-      "title": "Sistema de classificação de fraude assíncrono",
-      "description": "O gateway (Spring Boot) recebe a transação, devolve um ID e publica no Kafka. O analisador chama a API de inferência em FastAPI, com retentativas e Dead-Letter Topic, e o status fica no PostgreSQL. Sobe com docker compose.",
-      "tags": ["Java", "Spring Boot", "Kafka", "FastAPI", "PostgreSQL", "Docker"]
-    },
-    {
       "title": "Manutenção preditiva de turbofans (TCC)",
       "description": "Detecta anomalias sem usar o rótulo de falha, prevê a vida útil restante (RUL) nos dados NASA C-MAPSS e converte a previsão em alertas de manutenção com incerteza calibrada. Os resultados foram publicados em um site de painéis interativos.",
       "tags": ["Python", "PyTorch", "scikit-learn", "Plotly"]
@@ -66,7 +66,7 @@
       "tags": ["Python", "SQL", "S3", "Lambda", "EventBridge", "Athena", "Lake Formation"]
     },
     {
-      "title": "Plataforma de integração e conciliação operacional",
+      "title": "Smart Trading Portal",
       "description": "Aplicação interna que cruza dados de mercado com registros operacionais no MySQL e no S3. Substituiu conferências manuais e economiza cerca de 90 horas por mês por usuário.",
       "tags": ["Python", "FastAPI", "React", "MySQL", "S3", "Docker", "Kubernetes"]
     },
@@ -83,14 +83,9 @@
       "tags": ["Python", "Pandas", "Streamlit"]
     },
     {
-      "title": "Simulação de CRUD da BlockBuster",
-      "description": "CRUD de locação de filmes com API REST.",
-      "tags": ["Java", "Spring Boot", "MySQL"]
-    },
-    {
       "title": "Rossi Tecnologia em Podas",
       "description": "Site de uma empresa familiar, com envio de e-mails por API.",
-      "tags": ["HTML", "CSS", "JavaScript"]
+      "tags": ["React", "TypeScript", "HTML", "CSS"]
     },
     {
       "title": "Este portfólio",

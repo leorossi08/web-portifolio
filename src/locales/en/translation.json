@@ -6,6 +6,9 @@
   "stackLine": "Python · SQL · AWS",
   "description": "Computer Engineer from UFSCar (Dec 2026). At BTG Pactual, I built data pipelines and services in Python and SQL on AWS.",
   "openToWork": "Open to data engineering and software engineering roles.",
+  "citizenshipLabel": "Citizenships:",
+  "citizenshipBr": "Brazil",
+  "citizenshipEu": "EU (Italian)",
   "viewWork": "View projects",
   "scroll": "Scroll",
   "stats": [
@@ -24,6 +27,8 @@
   "dataEngineeringDesc": "Pipelines with EventBridge, Lambda, S3, Athena, Lake Formation and Glue. Partitioned SQL queries and parallel Python jobs.",
   "softwareEngineering": "Software development",
   "softwareEngineeringDesc": "Services in Python (FastAPI) and Java (Spring Boot), React front ends, PostgreSQL and MySQL, messaging with Kafka and SQS/SNS.",
+  "machineLearningAi": "Machine Learning & AI",
+  "machineLearningAiDesc": "Anomaly detection with industrial sensor data at Hyundai, predictive maintenance on NASA C-MAPSS, and fraud detection models using PyTorch, scikit-learn, and LightGBM.",
   "productLeadership": "Product and projects",
   "productLeadershipDesc": "As Product Owner at Cati Jr., I gathered requirements from clients, defined scope and tracked the teams' schedule.",
   "timelineTitle": "Timeline",
@@ -51,11 +56,6 @@
       "tags": ["Python", "LightGBM", "Kafka", "Spring Boot", "FastAPI", "React", "PostgreSQL"]
     },
     {
-      "title": "Asynchronous fraud classification system",
-      "description": "The gateway (Spring Boot) receives the transaction, returns an ID and publishes to Kafka. The analyzer calls the FastAPI inference service, with retries and a Dead-Letter Topic, and the status is stored in PostgreSQL. Starts with docker compose.",
-      "tags": ["Java", "Spring Boot", "Kafka", "FastAPI", "PostgreSQL", "Docker"]
-    },
-    {
       "title": "Predictive maintenance for turbofans (thesis)",
       "description": "Detects anomalies without using the failure label, predicts remaining useful life (RUL) on the NASA C-MAPSS data and turns the prediction into maintenance alerts with calibrated uncertainty. Results are published on an interactive dashboard site.",
       "tags": ["Python", "PyTorch", "scikit-learn", "Plotly"]
@@ -66,7 +66,7 @@
       "tags": ["Python", "SQL", "S3", "Lambda", "EventBridge", "Athena", "Lake Formation"]
     },
     {
-      "title": "Operational integration and reconciliation platform",
+      "title": "Smart Trading Portal",
       "description": "Internal application that matches market data against operational records in MySQL and S3. It replaced manual checks and saves about 90 hours per month per user.",
       "tags": ["Python", "FastAPI", "React", "MySQL", "S3", "Docker", "Kubernetes"]
     },
@@ -83,14 +83,9 @@
       "tags": ["Python", "Pandas", "Streamlit"]
     },
     {
-      "title": "BlockBuster CRUD Simulation",
-      "description": "Movie rental CRUD with a REST API.",
-      "tags": ["Java", "Spring Boot", "MySQL"]
-    },
-    {
       "title": "Rossi Tecnologia em Podas",
       "description": "Website for a family business, with email sending through an API.",
-      "tags": ["HTML", "CSS", "JavaScript"]
+      "tags": ["React", "TypeScript", "HTML", "CSS"]
     },
     {
       "title": "This portfolio",

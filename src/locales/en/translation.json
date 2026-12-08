@@ -4,7 +4,7 @@
   "lastName": "Rossi",
   "role": "Data and Software Engineer",
   "stackLine": "Python · SQL · AWS",
-  "description": "Computer Engineer from UFSCar (Dec 2026). At BTG Pactual, I build data pipelines and services in Python and SQL on AWS.",
+  "description": "Computer Engineer from UFSCar (Dec 2026). At BTG Pactual, I built data pipelines and services in Python and SQL on AWS.",
   "openToWork": "Open to data engineering and software engineering roles.",
   "viewWork": "View projects",
   "scroll": "Scroll",
@@ -15,8 +15,8 @@
     { "value": "53% → 73%", "label": "fraud recall in the ATF case, out-of-time validation" }
   ],
   "aboutMe": "About Me",
-  "aboutTitle": "What I do today",
-  "aboutBio1": "At BTG Pactual, I build daily AWS pipelines (EventBridge, Lambda, S3, Athena, Lake Formation and Glue) that deliver structured data to the analytics teams. Raw files stay in S3 for reprocessing and audit. I also write internal services in Python (FastAPI) and React, with PostgreSQL, MySQL and SQS/SNS queues, and watch failures and metrics in production through CloudWatch.",
+  "aboutTitle": "My experience",
+  "aboutBio1": "At BTG Pactual, I built daily AWS pipelines (EventBridge, Lambda, S3, Athena, Lake Formation and Glue) delivering structured data to analytics teams, while keeping raw files in S3 for reprocessing and audit. I also developed internal services in Python (FastAPI) and React, with PostgreSQL, MySQL and SQS/SNS queues, monitoring failures and metrics in production through CloudWatch.",
   "aboutBio2": "Before that, I interned at Hyundai in Smart Factory Innovation, cleaning sensor data and training anomaly detection models. At Cati Jr., UFSCar's junior company, I was a Product Owner and led projects, from client contact to the delivery schedule. I graduated in Computer Engineering from UFSCar in December 2026.",
   "getInTouch": "Get in touch",
   "downloadCv": "Download CV",
@@ -28,8 +28,8 @@
   "productLeadershipDesc": "As Product Owner at Cati Jr., I gathered requirements from clients, defined scope and tracked the teams' schedule.",
   "timelineTitle": "Timeline",
   "timeline": [
-    { "date": "Present", "title": "BTG Pactual", "role": "Software and Data Engineer", "text": "AWS pipelines, FastAPI and React services, CloudWatch monitoring." },
     { "date": "Dec 2026", "title": "UFSCar", "role": "Computer Engineering", "text": "Graduation. Thesis on predictive maintenance with the NASA C-MAPSS dataset." },
+    { "date": "Until Sep 2026", "title": "BTG Pactual", "role": "Software and Data Engineer", "text": "AWS pipelines, FastAPI and React services, CloudWatch monitoring." },
     { "date": "Jan – Feb 2025", "title": "Hyundai Motor Brasil", "role": "Data Scientist, Smart Factory Innovation summer internship", "text": "Industrial sensor data and anomaly detection." },
     { "date": "Oct 2022 – May 2024", "title": "Cati Jr. – UFSCar", "role": "Product Owner and project lead", "text": "Requirements, scope, contracts and delivery schedule." }
   ],

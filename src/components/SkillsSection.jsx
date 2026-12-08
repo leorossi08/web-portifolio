@@ -37,9 +37,15 @@ const groups = [
       { name: "Spring Boot" },
       { name: "Django" },
       { name: "Apache Kafka" },
+      { name: "pytest / JUnit" },
+    ],
+  },
+  {
+    key: "devops",
+    skills: [
       { name: "Docker" },
       { name: "Kubernetes" },
-      { name: "pytest / JUnit" },
+      { name: "GitHub Actions" },
       { name: "Git" },
     ],
   },

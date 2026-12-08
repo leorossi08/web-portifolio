@@ -5,21 +5,39 @@ import { useTranslation } from "react-i18next";
 const featuredData = [
   {
     image: "/projects/fraud-architecture.png",
+    imageFit: "contain",
     githubUrl: "https://github.com/leorossi08/atf-challenge-fraud-detection",
   },
-  { githubUrl: "https://github.com/leorossi08/credit-fraud-detection-system" },
-  { githubUrl: "https://github.com/leorossi08/cmapss-turbofan-predictive-maintenance" },
+  {
+    image: "/projects/cmapss-turbofan.jpg",
+    githubUrl: "https://github.com/leorossi08/cmapss-turbofan-predictive-maintenance",
+  },
   {},
   {},
-  { githubUrl: "https://github.com/leorossi08/desafio-taqtile" },
+  {
+    image: "/projects/quest-board.jpg",
+    githubUrl: "https://github.com/leorossi08/desafio-taqtile",
+  },
 ];
 
 // Ordem de "otherProjects" nos arquivos de tradução.
 const otherData = [
-  { githubUrl: "https://github.com/leorossi08/brazilian-championship-data-analysis" },
-  { githubUrl: "https://github.com/leorossi08/BlockbusterCRUD-SpringBoot" },
-  { githubUrl: "https://github.com/leorossi08/web-rossi-tecnologia-em-podas" },
-  { githubUrl: "https://github.com/leorossi08/web-portifolio" },
+  {
+    image: "/projects/brasileirao-analytics.jpg",
+    githubUrl: "https://github.com/leorossi08/brazilian-championship-data-analysis",
+  },
+  {
+    image: "/projects/blockbuster-crud.jpg",
+    githubUrl: "https://github.com/leorossi08/BlockbusterCRUD-SpringBoot",
+  },
+  {
+    image: "/projects/rossi-podas.jpg",
+    githubUrl: "https://github.com/leorossi08/web-rossi-tecnologia-em-podas",
+  },
+  {
+    image: "/projects/web-portifolio.jpg",
+    githubUrl: "https://github.com/leorossi08/web-portifolio",
+  },
 ];
 
 const Tags = ({ tags }) => (
@@ -80,12 +98,18 @@ export const ProjectsSection = () => {
               }`}
             >
               {project.image && (
-                <img
-                  src={project.image}
-                  alt={project.title}
-                  loading="lazy"
-                  className="w-full bg-white object-contain p-2"
-                />
+                <div className="overflow-hidden">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    loading="lazy"
+                    className={
+                      project.imageFit === "contain"
+                        ? "w-full bg-white object-contain p-2"
+                        : "w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105"
+                    }
+                  />
+                </div>
               )}
               <div className="p-6 flex flex-col flex-1">
                 <Tags tags={project.tags} />
@@ -104,12 +128,24 @@ export const ProjectsSection = () => {
         </h3>
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
           {others.map((project, i) => (
-            <div key={i} className="bg-card rounded-lg p-5 shadow-xs card-hover flex flex-col text-left">
-              <h4 className="font-semibold mb-1">{project.title}</h4>
-              <p className="text-muted-foreground text-sm mb-3">{project.description}</p>
-              <div className="mt-auto flex items-center justify-between">
-                <span className="text-xs text-muted-foreground">{project.tags.join(" · ")}</span>
-                <GithubLink url={project.githubUrl} />
+            <div key={i} className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover flex flex-col text-left">
+              {project.image && (
+                <div className="overflow-hidden">
+                  <img
+                    src={project.image}
+                    alt={project.title}
+                    loading="lazy"
+                    className="w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105"
+                  />
+                </div>
+              )}
+              <div className="p-5 flex flex-col flex-1">
+                <h4 className="font-semibold mb-1">{project.title}</h4>
+                <p className="text-muted-foreground text-sm mb-3">{project.description}</p>
+                <div className="mt-auto flex items-center justify-between gap-2">
+                  <span className="text-xs text-muted-foreground">{project.tags.join(" · ")}</span>
+                  <GithubLink url={project.githubUrl} />
+                </div>
               </div>
             </div>
           ))}

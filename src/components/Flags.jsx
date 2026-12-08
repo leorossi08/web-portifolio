@@ -1,6 +1,4 @@
-export const BrazilFlag = ({
-  className = "inline-block h-3 w-[18px] rounded-[2px] shrink-0",
-}) => (
+export const BrazilFlag = ({ className = "flag-icon" }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 24 16"
@@ -13,9 +11,7 @@ export const BrazilFlag = ({
   </svg>
 );
 
-export const EUFlag = ({
-  className = "inline-block h-3 w-[18px] rounded-[2px] shrink-0",
-}) => (
+export const EUFlag = ({ className = "flag-icon" }) => (
   <svg
     xmlns="http://www.w3.org/2000/svg"
     viewBox="0 0 24 16"

@@ -1,6 +1,7 @@
 import { useState } from "react";
 import { cn } from "@/lib/utils";
 import { useTranslation } from "react-i18next";
+import "../styles/SkillsSection.css";
 
 const skills = [
   { name: "Python", category: "data" },
@@ -41,29 +42,25 @@ const categories = ["all", "data", "backend", "frontend", "ml"];
 
 export const SkillsSection = () => {
   const [activeCategory, setActiveCategory] = useState("all");
-    const { t } = useTranslation();
+  const { t } = useTranslation();
 
   const filteredSkills = skills.filter(
     (skill) => activeCategory === "all" || skill.category === activeCategory
   );
 
   return (
-    <section id="skills" className="py-24 px-4 relative bg-secondary/30">
-      <div className="container mx-auto max-w-5xl">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-          <span className="text-primary">{t('mySkills')}</span>
-        </h2>
+    <section id="skills" className="skills-section">
+      <div className="section-container">
+        <h2 className="skills-heading">{t("mySkills")}</h2>
 
-        <div className="flex flex-wrap justify-center gap-4 mb-12">
+        <div className="skills-filters">
           {categories.map((category, key) => (
             <button
               key={key}
               onClick={() => setActiveCategory(category)}
               className={cn(
-                "px-5 py-2 rounded-full transition-colors duration-300",
-                activeCategory === category
-                  ? "bg-primary text-primary-foreground"
-                  : "bg-secondary/70 text-foreground hover:bg-secondary"
+                "skills-filter-btn",
+                activeCategory === category && "skills-filter-btn--active"
               )}
             >
               {t(`skillCategories.${category}`)}
@@ -71,15 +68,10 @@ export const SkillsSection = () => {
           ))}
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="skills-grid">
           {filteredSkills.map((skill, key) => (
-            <div
-              key={key}
-              className="bg-card p-6 rounded-lg shadow-xs card-hover"
-            >
-              <div className="text-left">
-                <h3 className="font-semibold text-lg"> {skill.name}</h3>
-              </div>
+            <div key={key} className="skills-card card-hover">
+              <h3 className="skills-card-title">{skill.name}</h3>
             </div>
           ))}
         </div>

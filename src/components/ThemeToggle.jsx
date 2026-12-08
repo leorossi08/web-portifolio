@@ -1,10 +1,10 @@
 import { Moon, Sun } from "lucide-react";
 import { useEffect, useState } from "react";
-import { cn } from "@/lib/utils";
+import "../styles/Navbar.css";
 
 export const ThemeToggle = () => {
   const [isDarkMode, setIsDarkMode] = useState(() => {
-    if (typeof window !== 'undefined') {
+    if (typeof window !== "undefined") {
       const storedTheme = localStorage.getItem("theme");
       return storedTheme !== "light";
     }
@@ -23,22 +23,19 @@ export const ThemeToggle = () => {
   }, [isDarkMode]);
 
   const toggleTheme = () => {
-    setIsDarkMode(prev => !prev);
+    setIsDarkMode((prev) => !prev);
   };
 
   return (
     <button
       onClick={toggleTheme}
-      className={cn(
-        "flex items-center justify-center p-2 rounded-md transition-colors duration-300 hover:bg-secondary",
-        "focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2 focus:ring-offset-background"
-      )}
+      className="icon-toggle-btn"
       aria-label="Toggle theme"
     >
       {isDarkMode ? (
-        <Sun className="h-5 w-5 text-yellow-300" />
+        <Sun className="theme-icon theme-icon--sun" />
       ) : (
-        <Moon className="h-5 w-5 text-blue-900" />
+        <Moon className="theme-icon theme-icon--moon" />
       )}
     </button>
   );

@@ -1,0 +1,118 @@
+.toast-viewport {
+  position: fixed;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  max-height: 100vh;
+  width: 100%;
+  flex-direction: column-reverse;
+  padding: 1rem;
+}
+
+@media (min-width: 640px) {
+  .toast-viewport {
+    bottom: 0;
+    right: 0;
+    top: auto;
+    flex-direction: column;
+  }
+}
+
+@media (min-width: 768px) {
+  .toast-viewport {
+    max-width: 420px;
+  }
+}
+
+.toast-root {
+  pointer-events: auto;
+  position: relative;
+  display: flex;
+  width: 100%;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  overflow: hidden;
+  border-radius: 0.375rem;
+  border: 1px solid hsl(var(--border));
+  padding: 1.5rem 2rem 1.5rem 1.5rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+.toast-root--default {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.toast-root--destructive {
+  border-color: #dc2626;
+  background-color: #dc2626;
+  color: #fef2f2;
+}
+
+.toast-content {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.toast-action {
+  display: inline-flex;
+  height: 2rem;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 0.375rem;
+  border: 1px solid hsl(var(--border));
+  background-color: transparent;
+  padding-inline: 0.75rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.toast-action:hover {
+  background-color: hsl(var(--card));
+}
+
+.toast-action:disabled {
+  pointer-events: none;
+  opacity: 0.5;
+}
+
+.toast-close {
+  position: absolute;
+  right: 0.5rem;
+  top: 0.5rem;
+  border-radius: 0.375rem;
+  padding: 0.25rem;
+  color: hsl(var(--foreground) / 0.5);
+  opacity: 0;
+  transition: opacity 0.2s ease, color 0.2s ease;
+}
+
+.toast-root:hover .toast-close,
+.toast-close:focus {
+  opacity: 1;
+}
+
+.toast-close:hover {
+  color: hsl(var(--foreground));
+}
+
+.toast-close-icon {
+  width: 1rem;
+  height: 1rem;
+}
+
+.toast-title {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  font-weight: 600;
+}
+
+.toast-description {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  opacity: 0.9;
+}

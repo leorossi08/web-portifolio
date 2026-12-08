@@ -1,30 +1,31 @@
 import { Github, Linkedin, Mail, Phone } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import "../styles/ContactSection.css";
 
 export const ContactSection = () => {
   const { t } = useTranslation();
 
   const contactInfo = [
     {
-      icon: <Mail className="h-7 w-7 text-primary" />,
+      icon: <Mail className="contact-icon" aria-hidden="true" />,
       title: "Email",
       value: "rossidouradoleonardo@gmail.com",
       href: "mailto:rossidouradoleonardo@gmail.com",
     },
     {
-      icon: <Linkedin className="h-7 w-7 text-primary" />,
+      icon: <Linkedin className="contact-icon" aria-hidden="true" />,
       title: "LinkedIn",
       value: "in/leo-rossi-dourado",
       href: "https://www.linkedin.com/in/leo-rossi-dourado/",
     },
     {
-      icon: <Github className="h-7 w-7 text-primary" />,
+      icon: <Github className="contact-icon" aria-hidden="true" />,
       title: "GitHub",
       value: "leorossi08",
       href: "https://github.com/leorossi08",
     },
     {
-      icon: <Phone className="h-7 w-7 text-primary" />,
+      icon: <Phone className="contact-icon" aria-hidden="true" />,
       title: "WhatsApp",
       value: "+55 (16) 99205-5788",
       href: "https://wa.me/5516992055788",
@@ -32,33 +33,24 @@ export const ContactSection = () => {
   ];
 
   return (
-    <section id="contact" className="py-24 px-4 relative bg-secondary/30">
-      <div className="container mx-auto max-w-5xl">
-        <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
-          {t('contactTitle')}
-        </h2>
+    <section id="contact" className="contact-section">
+      <div className="section-container">
+        <h2 className="contact-heading">{t("contactTitle")}</h2>
 
-        <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          {t('contactDescription')}
-        </p>
+        <p className="contact-description">{t("contactDescription")}</p>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="contact-grid">
           {contactInfo.map((item, index) => (
             <a
               key={index}
               href={item.href}
               target="_blank"
               rel="noopener noreferrer"
-              className="group bg-card p-6 rounded-lg shadow-xs card-hover flex flex-col items-center text-center"
+              className="contact-card card-hover"
             >
-              <div className="p-4 rounded-full bg-primary/10 mb-4 group-hover:bg-primary/20 transition-colors">
-                {item.icon}
-              </div>
-              <h3 className="font-semibold text-lg mb-1">{item.title}</h3>
-              {/* FIX: Added 'break-all' class to handle long text */}
-              <p className="text-muted-foreground group-hover:text-primary transition-colors break-all">
-                {item.value}
-              </p>
+              <div className="contact-icon-wrap">{item.icon}</div>
+              <h3 className="contact-card-title">{item.title}</h3>
+              <p className="contact-card-value">{item.value}</p>
             </a>
           ))}
         </div>

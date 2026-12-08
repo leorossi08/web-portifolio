@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useTranslation } from "react-i18next";
 import "../styles/Navbar.css";
 
@@ -39,19 +40,25 @@ const USFlag = () => (
 
 export const LanguageToggle = () => {
   const { i18n } = useTranslation();
+  const isPt = (i18n.resolvedLanguage || i18n.language || "").startsWith("pt");
+
+  useEffect(() => {
+    document.documentElement.lang = isPt ? "pt-BR" : "en";
+  }, [isPt]);
 
   const toggleLanguage = () => {
-    const newLang = i18n.language === "en" ? "pt" : "en";
-    i18n.changeLanguage(newLang);
+    i18n.changeLanguage(isPt ? "en" : "pt");
   };
 
   return (
     <button
       onClick={toggleLanguage}
       className="icon-toggle-btn"
-      aria-label="Toggle language"
+      aria-label={isPt ? "Switch to English" : "Mudar para português"}
+      title={isPt ? "English" : "Português"}
     >
-      {i18n.language === "en" ? <BrazilFlag /> : <USFlag />}
+      {isPt ? <BrazilFlag /> : <USFlag />}
+      <span className="lang-code">{isPt ? "PT" : "EN"}</span>
     </button>
   );
 };

@@ -27,6 +27,8 @@
   "dataEngineeringDesc": "Pipelines with EventBridge, Lambda, S3, Athena, Lake Formation and Glue. Partitioned SQL queries and parallel Python jobs.",
   "softwareEngineering": "Software development",
   "softwareEngineeringDesc": "Services in Python (FastAPI) and Java (Spring Boot), React front ends, PostgreSQL and MySQL, messaging with Kafka and SQS/SNS.",
+  "machineLearningAi": "Machine Learning & AI",
+  "machineLearningAiDesc": "Anomaly detection with industrial sensor data at Hyundai, predictive maintenance on NASA C-MAPSS, and fraud detection models using PyTorch, scikit-learn, and LightGBM.",
   "productLeadership": "Product and projects",
   "productLeadershipDesc": "As Product Owner at Cati Jr., I gathered requirements from clients, defined scope and tracked the teams' schedule.",
   "timelineTitle": "Timeline",

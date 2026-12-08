@@ -21,6 +21,16 @@ export const Navbar = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   useEffect(() => {
+    document.body.style.overflow = isMenuOpen ? "hidden" : "";
+    const onKey = (e) => e.key === "Escape" && setIsMenuOpen(false);
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = "";
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [isMenuOpen]);
+
+  useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
     };
@@ -32,7 +42,11 @@ export const Navbar = () => {
   return (
     <header>
       <nav
-        className={cn("navbar", isScrolled && "navbar--scrolled")}
+        className={cn(
+          "navbar",
+          isScrolled && "navbar--scrolled",
+          isMenuOpen && "navbar--menu-open"
+        )}
         aria-label="Primary navigation"
       >
       <div className="navbar-container">

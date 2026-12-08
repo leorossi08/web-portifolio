@@ -1,7 +1,7 @@
 # Portfólio — Leonardo Rossi
 
 Site pessoal em React + Vite + Tailwind CSS, com textos em português e inglês (i18next).
-Publicado em https://web-portifolio-eight.vercel.app
+Publicado em https://web-portifolio-gules.vercel.app
 
 ## Rodar localmente
 

@@ -9,7 +9,6 @@ Publicado em https://web-portifolio-eight.vercel.app
 npm ci
 npm run dev      # http://localhost:5173
 npm run build
-npm run lint
 ```
 
 ## Onde mudar o conteúdo

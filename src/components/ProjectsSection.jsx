@@ -12,8 +12,12 @@ const featuredData = [
     image: "/projects/cmapss-turbofan.jpg",
     githubUrl: "https://github.com/leorossi08/cmapss-turbofan-predictive-maintenance",
   },
-  {},
-  {},
+  {
+    image: "/projects/aws-datalake-athena.jpg",
+  },
+  {
+    image: "/projects/smart-trading-portal.jpg",
+  },
   {
     image: "/projects/quest-board.jpg",
     githubUrl: "https://github.com/leorossi08/desafio-taqtile",

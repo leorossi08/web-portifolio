@@ -7,13 +7,26 @@ const groups = [
     skills: [
       { name: "Python" },
       { name: "SQL" },
-      { name: "AWS" },
-      { name: "S3" },
-      { name: "Athena" },
-      { name: "Lake Formation" },
       { name: "ETL/ELT" },
       { name: "PostgreSQL" },
       { name: "MySQL" },
+      { name: "scikit-learn" },
+      { name: "Pandas" },
+      { name: "PyTorch" },
+      { name: "LightGBM / XGBoost" },
+    ],
+  },
+  {
+    key: "aws",
+    skills: [
+      { name: "S3" },
+      { name: "Athena" },
+      { name: "Lake Formation" },
+      { name: "Glue" },
+      { name: "Lambda" },
+      { name: "EventBridge" },
+      { name: "SQS/SNS" },
+      { name: "CloudWatch" },
     ],
   },
   {
@@ -24,11 +37,6 @@ const groups = [
       { name: "Spring Boot" },
       { name: "Django" },
       { name: "Apache Kafka" },
-      { name: "AWS Lambda" },
-      { name: "AWS Glue" },
-      { name: "EventBridge" },
-      { name: "SQS/SNS" },
-      { name: "CloudWatch" },
       { name: "Docker" },
       { name: "Kubernetes" },
       { name: "pytest / JUnit" },
@@ -38,15 +46,6 @@ const groups = [
   {
     key: "frontend",
     skills: [{ name: "React" }, { name: "JavaScript" }, { name: "HTML / CSS" }],
-  },
-  {
-    key: "ml",
-    skills: [
-      { name: "scikit-learn" },
-      { name: "Pandas" },
-      { name: "PyTorch" },
-      { name: "LightGBM / XGBoost" },
-    ],
   },
 ];
 

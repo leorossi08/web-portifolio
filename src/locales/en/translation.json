@@ -42,10 +42,10 @@
   ],
   "mySkills": "Skills",
   "skillCategories": {
-    "data": "Data and cloud",
+    "data": "Data and machine learning",
+    "aws": "AWS",
     "backend": "Backend",
-    "frontend": "Frontend",
-    "ml": "Machine learning"
+    "frontend": "Frontend"
   },
   "featuredProjects": "Projects",
   "projectsDescription": "Data and software projects, with the code on GitHub when it is public.",

@@ -54,11 +54,6 @@
       "tags": ["Python", "LightGBM", "Kafka", "Spring Boot", "FastAPI", "React", "PostgreSQL"]
     },
     {
-      "title": "Sistema de classificação de fraude assíncrono",
-      "description": "O gateway (Spring Boot) recebe a transação, devolve um ID e publica no Kafka. O analisador chama a API de inferência em FastAPI, com retentativas e Dead-Letter Topic, e o status fica no PostgreSQL. Sobe com docker compose.",
-      "tags": ["Java", "Spring Boot", "Kafka", "FastAPI", "PostgreSQL", "Docker"]
-    },
-    {
       "title": "Manutenção preditiva de turbofans (TCC)",
       "description": "Detecta anomalias sem usar o rótulo de falha, prevê a vida útil restante (RUL) nos dados NASA C-MAPSS e converte a previsão em alertas de manutenção com incerteza calibrada. Os resultados foram publicados em um site de painéis interativos.",
       "tags": ["Python", "PyTorch", "scikit-learn", "Plotly"]

@@ -66,7 +66,7 @@
       "tags": ["Python", "SQL", "S3", "Lambda", "EventBridge", "Athena", "Lake Formation"]
     },
     {
-      "title": "Plataforma de integração e conciliação operacional",
+      "title": "Smart Trading Portal",
       "description": "Aplicação interna que cruza dados de mercado com registros operacionais no MySQL e no S3. Substituiu conferências manuais e economiza cerca de 90 horas por mês por usuário.",
       "tags": ["Python", "FastAPI", "React", "MySQL", "S3", "Docker", "Kubernetes"]
     },

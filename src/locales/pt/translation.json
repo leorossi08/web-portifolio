@@ -42,11 +42,12 @@
   ],
   "mySkills": "Habilidades",
   "skillCategories": {
-    "all": "Todas",
-    "data": "Dados e cloud",
+    "data": "Data Science e Machine Learning",
+    "databases": "Bancos de dados",
+    "aws": "AWS",
     "backend": "Backend",
-    "frontend": "Frontend",
-    "ml": "Machine learning"
+    "devops": "DevOps",
+    "frontend": "Frontend"
   },
   "featuredProjects": "Projetos",
   "projectsDescription": "Projetos de dados e software, com o código no GitHub quando é público.",

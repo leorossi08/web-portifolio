@@ -1,5 +1,6 @@
 import { ArrowDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import { BrazilFlag, EUFlag } from "./Flags";
 
 export const HeroSection = () => {
   const { t, i18n } = useTranslation();
@@ -34,9 +35,21 @@ export const HeroSection = () => {
             {t('description')}
           </p>
 
-          <p className="text-sm text-muted-foreground opacity-0 animate-fade-in-delay-3">
-            {t('openToWork')}
-          </p>
+          <div className="flex flex-col items-center gap-2 text-sm text-muted-foreground opacity-0 animate-fade-in-delay-3">
+            <p>{t('openToWork')}</p>
+            <p className="inline-flex flex-wrap items-center justify-center gap-x-2 gap-y-1 px-3 py-1 rounded-full bg-secondary/50 border border-border/60 text-xs text-muted-foreground">
+              <span>{t('citizenshipLabel')}</span>
+              <span className="inline-flex items-center gap-1.5">
+                <BrazilFlag />
+                <span>{t('citizenshipBr')}</span>
+              </span>
+              <span aria-hidden="true">·</span>
+              <span className="inline-flex items-center gap-1.5">
+                <EUFlag />
+                <span>{t('citizenshipEu')}</span>
+              </span>
+            </p>
+          </div>
 
           <div className="pt-4 flex flex-col sm:flex-row gap-4 justify-center opacity-0 animate-fade-in-delay-4">
             <a href="#projects" className="cosmic-button">

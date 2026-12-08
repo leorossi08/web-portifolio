@@ -1,5 +1,33 @@
-import { Briefcase, Code, Database } from "lucide-react";
+import { Brain, Briefcase, Code, Database } from "lucide-react";
 import { useTranslation } from "react-i18next";
+import "../styles/AboutSection.css";
+
+const FOCUS_AREAS = [
+  {
+    key: "dataEngineering",
+    titleKey: "dataEngineering",
+    descKey: "dataEngineeringDesc",
+    Icon: Database,
+  },
+  {
+    key: "softwareEngineering",
+    titleKey: "softwareEngineering",
+    descKey: "softwareEngineeringDesc",
+    Icon: Code,
+  },
+  {
+    key: "machineLearningAi",
+    titleKey: "machineLearningAi",
+    descKey: "machineLearningAiDesc",
+    Icon: Brain,
+  },
+  {
+    key: "productLeadership",
+    titleKey: "productLeadership",
+    descKey: "productLeadershipDesc",
+    Icon: Briefcase,
+  },
+];
 
 export const AboutSection = () => {
   const { t, i18n } = useTranslation();
@@ -8,107 +36,69 @@ export const AboutSection = () => {
   const cvFile = isPt ? "/LeonardoRossi.pdf" : "/LeonardoRossi_english.pdf";
   const cvDownloadName = isPt ? "LeonardoRossi.pdf" : "LeonardoRossi_English.pdf";
   const timeline = t("timeline", { returnObjects: true });
+  const [headingFirst, ...headingRest] = t("aboutMe").split(" ");
 
   return (
-    <section id="about" className="py-24 px-4 relative">
-      {" "}
-      <div className="container mx-auto max-w-5xl">
-        <h2 className="text-3xl md:text-4xl font-bold mb-12 text-center">
-          {t('aboutMe').split(' ')[0]} <span className="text-primary"> {t('aboutMe').split(' ')[1]}</span>
+    <section id="about" className="about-section">
+      <div className="about-container">
+        <h2 className="about-heading">
+          {headingFirst}{" "}
+          <span className="about-heading-accent">{headingRest.join(" ")}</span>
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
-          <div className="space-y-6">
-            {/* --- Updated Main Bio Text --- */}
-            <h3 className="text-2xl font-semibold">
-              {t('aboutTitle')}
-            </h3>
+        <div className="about-grid">
+          <div className="about-bio">
+            <h3 className="about-bio-title">{t("aboutTitle")}</h3>
 
-            <p className="text-muted-foreground">
-              {t('aboutBio1')}
-            </p>
+            <p className="about-bio-text">{t("aboutBio1")}</p>
 
-            <p className="text-muted-foreground">
-              {t('aboutBio2')}
-            </p>
-            {/* --- End of Main Bio Text --- */}
+            <p className="about-bio-text">{t("aboutBio2")}</p>
 
-            <div className="flex flex-col sm:flex-row gap-4 pt-4 justify-center">
+            <div className="about-actions">
               <a href="#contact" className="cosmic-button">
-                {" "}
-                {t('getInTouch')}
+                {t("getInTouch")}
               </a>
 
               <a
                 href={cvFile}
                 download={cvDownloadName}
-                className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+                className="about-cv-button"
               >
-                {t('downloadCv')}
+                {t("downloadCv")}
               </a>
             </div>
           </div>
 
-          <div className="grid grid-cols-1 gap-6">
-            {/* --- Updated Info Cards --- */}
-            <div className="gradient-border p-6 card-hover">
-              <div className="flex items-start gap-4">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <Database className="h-6 w-6 text-primary" />
+          <div className="about-cards">
+            {FOCUS_AREAS.map(({ key, titleKey, descKey, Icon }) => (
+              <article key={key} className="about-card gradient-border card-hover">
+                <div className="about-card-content">
+                  <div className="about-card-icon-wrap" aria-hidden="true">
+                    <Icon className="about-card-icon" />
+                  </div>
+                  <div className="about-card-body">
+                    <h4 className="about-card-title">{t(titleKey)}</h4>
+                    <p className="about-card-desc">{t(descKey)}</p>
+                  </div>
                 </div>
-                <div className="text-left">
-                  <h4 className="font-semibold text-lg">{t('dataEngineering')}</h4>
-                  <p className="text-muted-foreground">
-                    {t('dataEngineeringDesc')}
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="gradient-border p-6 card-hover">
-              <div className="flex items-start gap-4">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <Code className="h-6 w-6 text-primary" />
-                </div>
-                <div className="text-left">
-                  <h4 className="font-semibold text-lg">{t('softwareEngineering')}</h4>
-                  <p className="text-muted-foreground">
-                    {t('softwareEngineeringDesc')}
-                  </p>
-                </div>
-              </div>
-            </div>
-            <div className="gradient-border p-6 card-hover">
-              <div className="flex items-start gap-4">
-                <div className="p-3 rounded-full bg-primary/10">
-                  <Briefcase className="h-6 w-6 text-primary" />
-                </div>
-
-                <div className="text-left">
-                  <h4 className="font-semibold text-lg">{t('productLeadership')}</h4>
-                  <p className="text-muted-foreground">
-                    {t('productLeadershipDesc')}
-                  </p>
-                </div>
-              </div>
-            </div>
-            {/* --- End of Info Cards --- */}
+              </article>
+            ))}
           </div>
         </div>
 
-        <h3 className="text-2xl font-semibold mt-20 mb-8 text-center">
-          {t('timelineTitle')}
-        </h3>
-        <ol className="max-w-3xl mx-auto border-l border-primary/40 space-y-8 ml-4 md:mx-auto">
+        <h3 className="about-timeline-title">{t("timelineTitle")}</h3>
+        <ol className="about-timeline">
           {timeline.map((item, i) => (
-            <li key={i} className="pl-6 relative">
-              <span className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-primary" />
+            <li key={i} className="about-timeline-item">
+              <span className="about-timeline-dot" aria-hidden="true" />
               {item.date && (
-                <p className="text-sm text-primary font-medium">{item.date}</p>
+                <p className="about-timeline-date">{item.date}</p>
               )}
-              <h4 className="font-semibold text-lg">
-                {item.title} <span className="text-muted-foreground font-normal">· {item.role}</span>
+              <h4 className="about-timeline-heading">
+                {item.title}{" "}
+                <span className="about-timeline-role">· {item.role}</span>
               </h4>
-              <p className="text-muted-foreground text-sm">{item.text}</p>
+              <p className="about-timeline-text">{item.text}</p>
             </li>
           ))}
         </ol>

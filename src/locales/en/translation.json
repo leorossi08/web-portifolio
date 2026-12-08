@@ -81,14 +81,9 @@
       "tags": ["Python", "Pandas", "Streamlit"]
     },
     {
-      "title": "BlockBuster CRUD Simulation",
-      "description": "Movie rental CRUD with a REST API.",
-      "tags": ["Java", "Spring Boot", "MySQL"]
-    },
-    {
       "title": "Rossi Tecnologia em Podas",
       "description": "Website for a family business, with email sending through an API.",
-      "tags": ["HTML", "CSS", "JavaScript"]
+      "tags": ["React", "TypeScript", "HTML", "CSS"]
     },
     {
       "title": "This portfolio",

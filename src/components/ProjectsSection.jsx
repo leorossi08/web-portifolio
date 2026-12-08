@@ -27,10 +27,6 @@ const otherData = [
     githubUrl: "https://github.com/leorossi08/brazilian-championship-data-analysis",
   },
   {
-    image: "/projects/blockbuster-crud.jpg",
-    githubUrl: "https://github.com/leorossi08/BlockbusterCRUD-SpringBoot",
-  },
-  {
     image: "/projects/rossi-podas.jpg",
     githubUrl: "https://github.com/leorossi08/web-rossi-tecnologia-em-podas",
   },
@@ -126,7 +122,7 @@ export const ProjectsSection = () => {
         <h3 className="text-2xl font-semibold mt-16 mb-6 text-center">
           {t("otherProjectsTitle")}
         </h3>
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {others.map((project, i) => (
             <div key={i} className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover flex flex-col text-left">
               {project.image && (

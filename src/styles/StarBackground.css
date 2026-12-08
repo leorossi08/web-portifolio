@@ -56,7 +56,8 @@
   border-radius: 9999px;
   background: linear-gradient(to right, #ffffff, #ffffff, transparent);
   box-shadow: 0 0 10px 5px rgba(255, 255, 255, 0.3);
-  animation: meteor 5s linear infinite;
+  opacity: 0;
+  animation: meteor 5s linear infinite backwards;
 }
 
 .meteor-streak:nth-of-type(1) { width: 90px;  height: 2px; left: 20%; top: 6%;  animation-delay: 0s;  animation-duration: 4.2s; }

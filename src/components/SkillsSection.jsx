@@ -33,6 +33,7 @@ const groups = [
   {
     key: "backend",
     skills: [
+      { name: "Python" },
       { name: "FastAPI" },
       { name: "Java" },
       { name: "Spring Boot" },

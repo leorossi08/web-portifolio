@@ -1,78 +1,76 @@
-import { useState } from "react";
-import { cn } from "@/lib/utils";
 import { useTranslation } from "react-i18next";
 import "../styles/SkillsSection.css";
 
-const skills = [
-  { name: "Python", category: "data" },
-  { name: "SQL", category: "data" },
-  { name: "AWS S3", category: "data" },
-  { name: "AWS Athena", category: "data" },
-  { name: "AWS Lake Formation", category: "data" },
-  { name: "AWS Glue", category: "data" },
-  { name: "AWS Lambda", category: "data" },
-  { name: "AWS EventBridge", category: "data" },
-  { name: "AWS SQS/SNS", category: "data" },
-  { name: "CloudWatch", category: "data" },
-  { name: "ETL/ELT", category: "data" },
-  { name: "PostgreSQL", category: "data" },
-  { name: "MySQL", category: "data" },
-
-  { name: "FastAPI", category: "backend" },
-  { name: "Java", category: "backend" },
-  { name: "Spring Boot", category: "backend" },
-  { name: "Django", category: "backend" },
-  { name: "Apache Kafka", category: "backend" },
-  { name: "Docker", category: "backend" },
-  { name: "Kubernetes", category: "backend" },
-  { name: "pytest / JUnit", category: "backend" },
-  { name: "Git", category: "backend" },
-
-  { name: "React", category: "frontend" },
-  { name: "JavaScript", category: "frontend" },
-  { name: "HTML / CSS", category: "frontend" },
-
-  { name: "scikit-learn", category: "ml" },
-  { name: "Pandas", category: "ml" },
-  { name: "PyTorch", category: "ml" },
-  { name: "LightGBM / XGBoost", category: "ml" },
+// core: habilidades principais, mostradas com chip preenchido.
+// detail: serviços agrupados sob um mesmo item (ex.: AWS).
+const groups = [
+  {
+    key: "data",
+    skills: [
+      { name: "Python", core: true },
+      { name: "SQL", core: true },
+      {
+        name: "AWS",
+        core: true,
+        detail: "S3 · Athena · Lake Formation · Glue · Lambda · EventBridge · SQS/SNS · CloudWatch",
+      },
+      { name: "ETL/ELT" },
+      { name: "PostgreSQL" },
+      { name: "MySQL" },
+    ],
+  },
+  {
+    key: "backend",
+    skills: [
+      { name: "FastAPI" },
+      { name: "Java" },
+      { name: "Spring Boot" },
+      { name: "Django" },
+      { name: "Apache Kafka" },
+      { name: "Docker" },
+      { name: "Kubernetes" },
+      { name: "pytest / JUnit" },
+      { name: "Git" },
+    ],
+  },
+  {
+    key: "frontend",
+    skills: [{ name: "React" }, { name: "JavaScript" }, { name: "HTML / CSS" }],
+  },
+  {
+    key: "ml",
+    skills: [
+      { name: "scikit-learn" },
+      { name: "Pandas" },
+      { name: "PyTorch" },
+      { name: "LightGBM / XGBoost" },
+    ],
+  },
 ];
 
-const categories = ["all", "data", "backend", "frontend", "ml"];
-
 export const SkillsSection = () => {
-  const [activeCategory, setActiveCategory] = useState("all");
   const { t } = useTranslation();
-
-  const filteredSkills = skills.filter(
-    (skill) => activeCategory === "all" || skill.category === activeCategory
-  );
 
   return (
     <section id="skills" className="skills-section">
       <div className="section-container">
         <h2 className="skills-heading">{t("mySkills")}</h2>
 
-        <div className="skills-filters">
-          {categories.map((category, key) => (
-            <button
-              key={key}
-              onClick={() => setActiveCategory(category)}
-              aria-pressed={activeCategory === category}
-              className={cn(
-                "skills-filter-btn",
-                activeCategory === category && "skills-filter-btn--active"
-              )}
-            >
-              {t(`skillCategories.${category}`)}
-            </button>
-          ))}
-        </div>
-
-        <div className="skills-grid">
-          {filteredSkills.map((skill, key) => (
-            <div key={key} className="skills-card card-hover">
-              <h3 className="skills-card-title">{skill.name}</h3>
+        <div className="skills-groups">
+          {groups.map((group) => (
+            <div key={group.key} className="skills-group">
+              <h3 className="skills-group-title">{t(`skillCategories.${group.key}`)}</h3>
+              <ul className="skills-chips">
+                {group.skills.map((skill) => (
+                  <li
+                    key={skill.name}
+                    className={skill.core ? "skills-chip skills-chip--core" : "skills-chip"}
+                  >
+                    <span className="skills-chip-name">{skill.name}</span>
+                    {skill.detail && <span className="skills-chip-detail">{skill.detail}</span>}
+                  </li>
+                ))}
+              </ul>
             </div>
           ))}
         </div>

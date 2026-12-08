@@ -20,65 +20,59 @@
   }
 }
 
-.skills-filters {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 1rem;
-  margin-bottom: 3rem;
-}
-
-.skills-filter-btn {
-  padding: 0.5rem 1.25rem;
-  border-radius: 9999px;
-  background-color: hsl(var(--card));
-  color: hsl(var(--foreground));
-  border: 1px solid hsl(var(--border));
-  transition: background-color 0.3s ease, color 0.3s ease;
-}
-
-.skills-filter-btn:hover {
-  background-color: hsl(var(--primary) / 0.12);
-}
-
-.skills-filter-btn--active {
-  background-color: hsl(var(--primary));
-  color: hsl(var(--primary-foreground));
-  border-color: hsl(var(--primary));
-}
-
-.skills-filter-btn--active:hover {
-  background-color: hsl(var(--primary));
-}
-
-.skills-grid {
+.skills-groups {
   display: grid;
-  grid-template-columns: 1fr;
-  gap: 1.5rem;
+  gap: 2rem;
+  max-width: 48rem;
+  margin: 0 auto;
 }
 
-@media (min-width: 640px) {
-  .skills-grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
-}
-
-@media (min-width: 1024px) {
-  .skills-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-  }
-}
-
-.skills-card {
-  background-color: hsl(var(--card));
-  padding: 1.5rem;
-  border-radius: 0.5rem;
-  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+.skills-group-title {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: hsl(var(--foreground) / 0.6);
+  margin-bottom: 0.75rem;
   text-align: left;
 }
 
-.skills-card-title {
+.skills-chips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skills-chip {
+  display: inline-flex;
+  flex-direction: column;
+  padding: 0.375rem 0.875rem;
+  border-radius: 9999px;
+  border: 1px solid hsl(var(--border));
+  background-color: hsl(var(--card));
+  font-size: 0.9375rem;
+  line-height: 1.4;
+}
+
+.skills-chip--core {
+  background-color: hsl(var(--primary));
+  border-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
   font-weight: 600;
-  font-size: 1.125rem;
-  line-height: 1.75rem;
+  text-align: left;
+}
+
+.skills-chip-detail {
+  font-size: 0.75rem;
+  font-weight: 400;
+  opacity: 0.85;
+}
+
+/* O chip da AWS ocupa a linha inteira para listar os serviços sem quebrar feio. */
+.skills-chip:has(.skills-chip-detail) {
+  border-radius: 1rem;
+  flex: 1 1 100%;
 }

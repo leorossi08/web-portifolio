@@ -42,7 +42,6 @@
   ],
   "mySkills": "Skills",
   "skillCategories": {
-    "all": "All",
     "data": "Data and cloud",
     "backend": "Backend",
     "frontend": "Frontend",

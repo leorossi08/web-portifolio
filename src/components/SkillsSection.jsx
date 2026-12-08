@@ -6,15 +6,16 @@ const groups = [
     key: "data",
     skills: [
       { name: "Python" },
-      { name: "SQL" },
       { name: "ETL/ELT" },
-      { name: "PostgreSQL" },
-      { name: "MySQL" },
       { name: "scikit-learn" },
       { name: "Pandas" },
       { name: "PyTorch" },
       { name: "LightGBM / XGBoost" },
     ],
+  },
+  {
+    key: "databases",
+    skills: [{ name: "SQL" }, { name: "PostgreSQL" }, { name: "MySQL" }],
   },
   {
     key: "aws",

@@ -42,7 +42,8 @@
   ],
   "mySkills": "Skills",
   "skillCategories": {
-    "data": "Data and machine learning",
+    "data": "Data Science and Machine Learning",
+    "databases": "Databases",
     "aws": "AWS",
     "backend": "Backend",
     "devops": "DevOps",

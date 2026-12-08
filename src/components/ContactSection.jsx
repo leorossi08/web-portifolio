@@ -8,8 +8,8 @@ export const ContactSection = () => {
     {
       icon: <Mail className="h-7 w-7 text-primary" />,
       title: "Email",
-      value: "leonardorossi@estudante.ufscar.br",
-      href: "mailto:leonardorossi@estudante.ufscar.br",
+      value: "rossidouradoleonardo@gmail.com",
+      href: "mailto:rossidouradoleonardo@gmail.com",
     },
     {
       icon: <Linkedin className="h-7 w-7 text-primary" />,
@@ -27,7 +27,6 @@ export const ContactSection = () => {
       icon: <Phone className="h-7 w-7 text-primary" />,
       title: "WhatsApp",
       value: "+55 (16) 99205-5788",
-      // TODO: Replace with your actual WhatsApp number
       href: "https://wa.me/5516992055788",
     },
   ];
@@ -36,7 +35,7 @@ export const ContactSection = () => {
     <section id="contact" className="py-24 px-4 relative bg-secondary/30">
       <div className="container mx-auto max-w-5xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
-          {t('contactTitle').split(' ')[0]} <span className="text-primary"> {t('contactTitle').split(' ')[1]} {t('contactTitle').split(' ')[2]}</span>
+          {t('contactTitle')}
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">

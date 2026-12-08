@@ -1,6 +1,7 @@
 import { Navbar } from "../components/Navbar";
 import { StarBackground } from "@/components/StarBackground";
 import { HeroSection } from "../components/HeroSection";
+import { StatsSection } from "../components/StatsSection";
 import { AboutSection } from "../components/AboutSection";
 import { SkillsSection } from "../components/SkillsSection";
 import { ProjectsSection } from "../components/ProjectsSection";
@@ -18,6 +19,7 @@ export const Home = () => {
       {/* Main Content */}
       <main>
         <HeroSection />
+        <StatsSection />
         <AboutSection />
         <SkillsSection />
         <ProjectsSection />

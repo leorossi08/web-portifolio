@@ -1,0 +1,146 @@
+.navbar {
+  position: fixed;
+  width: 100%;
+  z-index: 40;
+  padding-block: 1.25rem;
+  transition: padding 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.navbar--scrolled {
+  padding-block: 0.75rem;
+  background-color: hsl(var(--background));
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.08);
+}
+
+.navbar-container {
+  max-width: 80rem;
+  margin-inline: auto;
+  padding-inline: 2rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.navbar-brand {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 700;
+  color: hsl(var(--primary));
+  display: flex;
+  align-items: center;
+}
+
+.navbar-brand-text {
+  position: relative;
+  z-index: 10;
+  color: hsl(var(--foreground));
+}
+
+.navbar-desktop {
+  display: none;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+  .navbar-desktop {
+    display: flex;
+  }
+}
+
+.navbar-link {
+  color: hsl(var(--foreground) / 0.8);
+  transition: color 0.3s ease;
+}
+
+.navbar-link:hover {
+  color: hsl(var(--primary));
+}
+
+.navbar-controls {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.navbar-menu-toggle {
+  padding: 0.5rem;
+  color: hsl(var(--foreground));
+  z-index: 50;
+}
+
+@media (min-width: 768px) {
+  .navbar-menu-toggle {
+    display: none;
+  }
+}
+
+.navbar-mobile-menu {
+  position: fixed;
+  inset: 0;
+  background-color: hsl(var(--background));
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  transform: translateX(100%);
+  transition: transform 0.3s ease-in-out;
+}
+
+.navbar-mobile-menu--open {
+  transform: translateX(0);
+}
+
+@media (min-width: 768px) {
+  .navbar-mobile-menu {
+    display: none;
+  }
+}
+
+.navbar-mobile-links {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2rem;
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+}
+
+.navbar-mobile-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-top: 1.5rem;
+}
+
+.icon-toggle-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.5rem;
+  border-radius: 0.375rem;
+  transition: background-color 0.3s ease;
+}
+
+.icon-toggle-btn:hover {
+  background-color: hsl(var(--foreground) / 0.08);
+}
+
+.icon-toggle-btn:focus-visible {
+  outline: 2px solid hsl(var(--primary));
+  outline-offset: 2px;
+}
+
+.theme-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+}
+
+.theme-icon--sun {
+  color: #fde047;
+}
+
+.theme-icon--moon {
+  color: #1e3a8a;
+}

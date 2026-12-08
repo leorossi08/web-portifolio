@@ -1,0 +1,153 @@
+.hero-section {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding-inline: 1rem;
+}
+
+.hero-container {
+  max-width: 56rem;
+  margin-inline: auto;
+  text-align: center;
+  z-index: 10;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.hero-title {
+  font-size: 2.25rem;
+  line-height: 2.5rem;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 768px) {
+  .hero-title {
+    font-size: 3.75rem;
+    line-height: 1;
+  }
+}
+
+.hero-title-primary {
+  color: hsl(var(--primary));
+}
+
+.hero-title-last {
+  margin-left: 0.5rem;
+}
+
+.hero-role {
+  font-size: 1.25rem;
+  line-height: 1.75rem;
+  font-weight: 600;
+}
+
+@media (min-width: 768px) {
+  .hero-role {
+    font-size: 1.5rem;
+    line-height: 2rem;
+  }
+}
+
+.hero-stack {
+  color: hsl(var(--primary));
+}
+
+.hero-description {
+  font-size: 1.125rem;
+  line-height: 1.75rem;
+  color: hsl(var(--foreground) / 0.78);
+  max-width: 42rem;
+  margin-inline: auto;
+}
+
+.hero-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--foreground) / 0.72);
+}
+
+.hero-citizenship-pill {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  column-gap: 0.5rem;
+  row-gap: 0.25rem;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  background-color: hsl(var(--card) / 0.75);
+  border: 1px solid hsl(var(--border));
+  font-size: 0.75rem;
+  line-height: 1rem;
+  color: hsl(var(--foreground) / 0.75);
+}
+
+.hero-citizenship-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.375rem;
+}
+
+.flag-icon {
+  display: inline-block;
+  height: 0.75rem;
+  width: 18px;
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.hero-actions {
+  padding-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  justify-content: center;
+}
+
+@media (min-width: 640px) {
+  .hero-actions {
+    flex-direction: row;
+  }
+}
+
+.hero-scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  display: none;
+  flex-direction: column;
+  align-items: center;
+  animation: bounce-subtle 1s infinite;
+}
+
+@media (min-width: 640px) {
+  .hero-scroll-indicator {
+    display: flex;
+  }
+}
+
+.hero-scroll-label {
+  font-size: 0.875rem;
+  line-height: 1.25rem;
+  color: hsl(var(--foreground) / 0.72);
+  margin-bottom: 0.5rem;
+}
+
+.hero-scroll-icon {
+  height: 1.25rem;
+  width: 1.25rem;
+  color: hsl(var(--primary));
+}

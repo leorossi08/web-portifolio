@@ -2,75 +2,106 @@
   "greeting": "Hi, I'm",
   "name": "Leonardo",
   "lastName": "Rossi",
-  "description": "I am a Computer Engineering student at UFSCar driven by a passion for software development, automation, and data science. I apply my skills in software engineering and solving complex real-world challenges, especially through Data Science perspectives. My ambition and eagerness to learn lead me to embrace new technologies and challenges where I can contribute and grow. Check some of my work!",
-  "viewWork": "View My Work",
+  "role": "Data and Software Engineer",
+  "stackLine": "Python · SQL · AWS",
+  "description": "Computer Engineer from UFSCar (Dec 2026). At BTG Pactual, I built data pipelines and services in Python and SQL on AWS.",
+  "openToWork": "Open to data engineering and software engineering roles.",
+  "viewWork": "View projects",
   "scroll": "Scroll",
+  "stats": [
+    { "value": "9 → <3 min", "label": "run time of data flows at BTG, a 67% reduction" },
+    { "value": "~90 h/month", "label": "less manual checking per user on the reconciliation platform" },
+    { "value": "R² > 0.95", "label": "on the anomaly detection models at Hyundai" },
+    { "value": "53% → 73%", "label": "fraud recall in the ATF case, out-of-time validation" }
+  ],
   "aboutMe": "About Me",
-  "aboutTitle": "A Little of My Journey",
-  "aboutBio1": "I built my professional foundation at Cati Jr., leading agile software projects from client engagement to final development. This experience was highly rewarding, as I contributed to projects accounting for up to 35% of the company's revenue. Building on this, my focus evolved towards data science. I deepened this passion as part of a data science group at UFSCar exploring NLP and as a scientific researcher for USP, where I applied data analysis to predict structural needs in tunnels.",
-  "aboutBio2": "This journey culminated in a summer internship with Hyundai's Smart Factory Innovation team. In that dynamic setting, I not only applied my technical skills by developing predictive AI and Machine Learning models for anomaly detection , but also significantly enhanced crucial soft skills, including public speaking and teamwork. Now, as a intern at BTG Pactual Automation team, I am contributing to eficciency gain in the bank and taking on important projects, while learning new technologies.",
-  "getInTouch": "Get In Touch",
+  "aboutTitle": "My experience",
+  "aboutBio1": "At BTG Pactual, I built daily AWS pipelines (EventBridge, Lambda, S3, Athena, Lake Formation and Glue) delivering structured data to analytics teams, while keeping raw files in S3 for reprocessing and audit. I also developed internal services in Python (FastAPI) and React, with PostgreSQL, MySQL and SQS/SNS queues, monitoring failures and metrics in production through CloudWatch.",
+  "aboutBio2": "Before that, I interned at Hyundai in Smart Factory Innovation, cleaning sensor data and training anomaly detection models. At Cati Jr., UFSCar's junior company, I was a Product Owner and led projects, from client contact to the delivery schedule. I graduated in Computer Engineering from UFSCar in December 2026.",
+  "getInTouch": "Get in touch",
   "downloadCv": "Download CV",
-  "softwareEngineering": "Software Engineering",
-  "softwareEngineeringDesc": "Specializing in full-stack development, I build scalable and efficient software solutions using Java (SpringBoot), Python (Django), React, and databases like PostgreSQL and MySQL.",
-  "dataIntelligence": "Data Science",
-  "dataIntelligenceDesc": "I unlock strategic insights from data using Machine Learning and AI. My expertise includes Python, Pandas, Scikit-learn, and PyTorch to build predictive models and data-driven solutions.",
-  "productLeadership": "Product Leadership",
-  "productLeadershipDesc": "As a Product Owner, I guide agile projects from concept to completion. I manage the entire product lifecycle, from client relations and requirements gathering to development and delivery, ensuring high-impact results.",
-  "mySkills": "My Skills",
-  "featuredProjects": "Featured Projects",
-  "projectsDescription": "Here are some of the projects and professional experiences that have shaped my skills.",
+  "dataEngineering": "Data engineering",
+  "dataEngineeringDesc": "Pipelines with EventBridge, Lambda, S3, Athena, Lake Formation and Glue. Partitioned SQL queries and parallel Python jobs.",
+  "softwareEngineering": "Software development",
+  "softwareEngineeringDesc": "Services in Python (FastAPI) and Java (Spring Boot), React front ends, PostgreSQL and MySQL, messaging with Kafka and SQS/SNS.",
+  "productLeadership": "Product and projects",
+  "productLeadershipDesc": "As Product Owner at Cati Jr., I gathered requirements from clients, defined scope and tracked the teams' schedule.",
+  "timelineTitle": "Timeline",
+  "timeline": [
+    { "date": "Dec 2026", "title": "UFSCar", "role": "Computer Engineering", "text": "Graduation. Thesis on predictive maintenance with the NASA C-MAPSS dataset." },
+    { "date": "Until Sep 2026", "title": "BTG Pactual", "role": "Software and Data Engineer", "text": "AWS pipelines, FastAPI and React services, CloudWatch monitoring." },
+    { "date": "Jan – Feb 2025", "title": "Hyundai Motor Brasil", "role": "Data Scientist, Smart Factory Innovation summer internship", "text": "Industrial sensor data and anomaly detection." },
+    { "date": "Oct 2022 – May 2024", "title": "Cati Jr. – UFSCar", "role": "Product Owner and project lead", "text": "Requirements, scope, contracts and delivery schedule." }
+  ],
+  "mySkills": "Skills",
+  "skillCategories": {
+    "all": "All",
+    "data": "Data and cloud",
+    "backend": "Backend",
+    "frontend": "Frontend",
+    "ml": "Machine learning"
+  },
+  "featuredProjects": "Projects",
+  "projectsDescription": "Data and software projects, with the code on GitHub when it is public.",
+  "otherProjectsTitle": "Other projects",
   "projectList": [
     {
-      "id": 1,
-      "title": "Hyundai - Smart Factory Innovation",
-      "description": "Developed predictive Machine Learning models for anomaly detection, contributing to preventive maintenance.",
-      "tags": ["Python", "Machine Learning", "Scikit-learn", "AI"]
+      "title": "Real-time fraud detection (ATF case)",
+      "description": "Technical case with 523k synthetic transactions from 2025. The legacy score had a −0.003 correlation with fraud. I compared 8 models with walk-forward validation (LightGBM, ROC-AUC 0.985) and served the model in a Kafka pipeline with Spring Boot, FastAPI and a React dashboard. A block-plus-2FA policy raised recall from 53% to 73%.",
+      "tags": ["Python", "LightGBM", "Kafka", "Spring Boot", "FastAPI", "React", "PostgreSQL"]
     },
     {
-      "id": 2,
-      "title": "Brazilian Championship Analytics",
-      "description": "Interactive dashboard visualizing ball possession, passes, and counterattacks from the Brazilian Championship.",
-      "tags": ["Python", "Pandas", "Streamlit", "Data Viz"]
+      "title": "Asynchronous fraud classification system",
+      "description": "The gateway (Spring Boot) receives the transaction, returns an ID and publishes to Kafka. The analyzer calls the FastAPI inference service, with retries and a Dead-Letter Topic, and the status is stored in PostgreSQL. Starts with docker compose.",
+      "tags": ["Java", "Spring Boot", "Kafka", "FastAPI", "PostgreSQL", "Docker"]
     },
     {
-      "id": 3,
-      "title": "Cati Jr. - Commercial Member",
-      "description": "Experience in leading projects using agile methodologies, with direct involvement in client relations, requirements gathering and documentation.",
-      "tags": ["Agile Methods", "Management", "Product Owner"]
+      "title": "Predictive maintenance for turbofans (thesis)",
+      "description": "Detects anomalies without using the failure label, predicts remaining useful life (RUL) on the NASA C-MAPSS data and turns the prediction into maintenance alerts with calibrated uncertainty. Results are published on an interactive dashboard site.",
+      "tags": ["Python", "PyTorch", "scikit-learn", "Plotly"]
     },
     {
-      "id": 4,
-      "title": "BlockBuster CRUD Simulation",
-      "description": "A simulated CRUD application for a movie rental service, showcasing full-stack development skills.",
-      "tags": ["Java", "SpringBoot", "HTML", "CSS", "MySQL", "API"]
+      "title": "Serverless ingestion and governance pipeline on AWS",
+      "description": "Pulls data from APIs, saves the raw layer in S3, runs validations and catalogs the tables in Athena, with access control through Lake Formation.",
+      "tags": ["Python", "SQL", "S3", "Lambda", "EventBridge", "Athena", "Lake Formation"]
     },
     {
-      "id": 5,
-      "title": "Rossi Pruning Technology",
-      "description": "Developed a web page for a family business, showcasing services and products. Also had the use of email API integration.",
-      "image": "/projects/project5.jpg",
-      "tags": ["HTML", "CSS", "API", "JavaScript"]
+      "title": "Operational integration and reconciliation platform",
+      "description": "Internal application that matches market data against operational records in MySQL and S3. It replaced manual checks and saves about 90 hours per month per user.",
+      "tags": ["Python", "FastAPI", "React", "MySQL", "S3", "Docker", "Kubernetes"]
     },
     {
-      "id": 6,
-      "title": "Portfolio Website",
-      "description": "Literally the website you are currently viewing, built with React and Tailwind CSS.",
-      "image": "/projects/project6.png",
-      "tags": ["React", "CSS", "JavaScript"],
-      "githubUrl": "https://github.com/leorossi08/web-portifolio"
-    },
-    {
-      "id": 7,
-      "title": "BTG Pactual - Automation Intern",
-      "description": "Currently working on automating processes and developing solutions to enhance operational efficiency.",
-      "image": "/projects/project7.png",
-      "tags": ["AWS Lambda", "API Gateway", "Glue", "Power Automate", "Rest API", "Python"]
+      "title": "Quest Board (Taqtile technical challenge)",
+      "description": "Full-stack app in FastAPI and React: quest difficulty and editing, XP bar, soft delete, search, tags, drag and drop, end-to-end tests and CI on GitHub Actions.",
+      "tags": ["Python", "FastAPI", "React", "PostgreSQL", "GitHub Actions"]
     }
   ],
-  "checkGithub": "Check My Github",
+  "otherProjects": [
+    {
+      "title": "Brazilian Championship Analytics",
+      "description": "Dashboard with ball possession, passes and counterattacks.",
+      "tags": ["Python", "Pandas", "Streamlit"]
+    },
+    {
+      "title": "BlockBuster CRUD Simulation",
+      "description": "Movie rental CRUD with a REST API.",
+      "tags": ["Java", "Spring Boot", "MySQL"]
+    },
+    {
+      "title": "Rossi Tecnologia em Podas",
+      "description": "Website for a family business, with email sending through an API.",
+      "tags": ["HTML", "CSS", "JavaScript"]
+    },
+    {
+      "title": "This portfolio",
+      "description": "React, Tailwind CSS and i18n in Portuguese and English.",
+      "tags": ["React", "Tailwind CSS", "Vite"]
+    }
+  ],
+  "checkGithub": "See GitHub",
   "contactTitle": "Get In Touch",
-  "contactDescription": "Feel free to reach out!",
+  "contactDescription": "Have a role or a project in mind? Write to me by email, LinkedIn or WhatsApp.",
+  "footer": "Data and Software Engineer. UFSCar, Computer Engineering.",
   "nav": {
     "home": "Home",
     "about": "About",

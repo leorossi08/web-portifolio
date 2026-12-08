@@ -1,135 +1,115 @@
-import { ArrowRight, ExternalLink, Github } from "lucide-react";
+import { ArrowRight, Github } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
-// Dados estáticos dos projetos (que não mudam com o idioma)
-const projectsData = [
+// Dados que não mudam com o idioma. A ordem segue a de "projectList" nos arquivos de tradução.
+const featuredData = [
   {
-    id: 1,
-    image: "/projects/project1.jpg",
-    tags: ["Python", "Machine Learning", "Scikit-learn", "AI"],
+    image: "/projects/fraud-architecture.png",
+    githubUrl: "https://github.com/leorossi08/atf-challenge-fraud-detection",
   },
-  {
-    id: 2,
-    image: "/projects/project2.png",
-    tags: ["Python", "Pandas", "Streamlit", "Data Visualization"],
-    githubUrl: "https://github.com/leorossi08/brazilian-championship-data-analysis",
-  },
-  {
-    id: 3,
-    image: "/projects/project3.png",
-    tags: ["Agile Method", "Management", "Product Owner"],
-  },
-  {
-    id: 4,
-    image: "/projects/project4.png",
-    tags: ["Java", "SpringBoot", "HTML", "CSS", "MySQL", "API"],
-    githubUrl: "https://github.com/leorossi08/BlockbusterCRUD-SpringBoot",
-  },
-  {
-    id: 5,
-    image: "/projects/project5.jpg",
-    tags: ["HTML", "CSS", "API", "JavaScript"],
-    demoUrl: "https://rossipodas.com.br",
-    githubUrl: "https://github.com/leorossi08/web-rossi-tecnologia-em-podas",
-  },
-  {
-    id: 6,
-    image: "/projects/project6.png",
-    tags: ["React", "CSS", "JavaScript"],
-    githubUrl: "https://github.com/leorossi08/web-portifolio",
-  },
-  {
-    id: 7,
-    image: "/projects/project7.png",
-    tags: ["AWS Lambda", "API Gateway", "Glue", "Power Automate", "Rest API", "Python"],
-  }
+  { githubUrl: "https://github.com/leorossi08/credit-fraud-detection-system" },
+  { githubUrl: "https://github.com/leorossi08/cmapss-turbofan-predictive-maintenance" },
+  {},
+  {},
+  { githubUrl: "https://github.com/leorossi08/desafio-taqtile" },
 ];
 
+// Ordem de "otherProjects" nos arquivos de tradução.
+const otherData = [
+  { githubUrl: "https://github.com/leorossi08/brazilian-championship-data-analysis" },
+  { githubUrl: "https://github.com/leorossi08/BlockbusterCRUD-SpringBoot" },
+  { githubUrl: "https://github.com/leorossi08/web-rossi-tecnologia-em-podas" },
+  { githubUrl: "https://github.com/leorossi08/web-portifolio" },
+];
+
+const Tags = ({ tags }) => (
+  <div className="flex flex-wrap gap-2 mb-4">
+    {tags.map((tag, i) => (
+      <span
+        key={i}
+        className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground"
+      >
+        {tag}
+      </span>
+    ))}
+  </div>
+);
+
+const GithubLink = ({ url }) =>
+  url ? (
+    <a
+      href={url}
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="GitHub"
+      className="text-foreground/80 hover:text-primary transition-colors duration-300"
+    >
+      <Github size={20} />
+    </a>
+  ) : null;
 
 export const ProjectsSection = () => {
   const { t } = useTranslation();
-  
-  // Busca a lista de projetos traduzidos do arquivo JSON
-  const translatedProjects = t('projectList', { returnObjects: true });
 
-  // Combina os dados estáticos com os textos traduzidos
-  const projects = projectsData.map((project, index) => {
-    // Garante que existe uma tradução correspondente antes de combinar
-    if (translatedProjects[index]) {
-      return {
-        ...project, // Dados estáticos: id, image, tags, githubUrl
-        ...translatedProjects[index], // Dados traduzidos: title, description
-      };
-    }
-    return project; // Retorna o projeto apenas com dados estáticos se não houver tradução
-  });
-
+  const featured = t("projectList", { returnObjects: true }).map((p, i) => ({
+    ...featuredData[i],
+    ...p,
+  }));
+  const others = t("otherProjects", { returnObjects: true }).map((p, i) => ({
+    ...otherData[i],
+    ...p,
+  }));
 
   return (
     <section id="projects" className="py-24 px-4 relative">
       <div className="container mx-auto max-w-5xl">
         <h2 className="text-3xl md:text-4xl font-bold mb-4 text-center">
-          {t('featuredProjects').split(' ')[0]} <span className="text-primary"> {t('featuredProjects').split(' ')[1]} </span>
+          <span className="text-primary">{t("featuredProjects")}</span>
         </h2>
 
         <p className="text-center text-muted-foreground mb-12 max-w-2xl mx-auto">
-          {t('projectsDescription')}
+          {t("projectsDescription")}
         </p>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projects.map((project) => (
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-8">
+          {featured.map((project, i) => (
             <div
-              key={project.id}
-              className="group bg-card rounded-lg overflow-hidden shadow-xs card-hover"
+              key={i}
+              className={`group bg-card rounded-lg overflow-hidden shadow-xs card-hover flex flex-col text-left ${
+                i === 0 ? "md:col-span-2" : ""
+              }`}
             >
-              <div className="h-48 overflow-hidden">
+              {project.image && (
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110"
+                  loading="lazy"
+                  className="w-full bg-white object-contain p-2"
                 />
+              )}
+              <div className="p-6 flex flex-col flex-1">
+                <Tags tags={project.tags} />
+                <h3 className="text-xl font-semibold mb-2">{project.title}</h3>
+                <p className="text-muted-foreground text-sm mb-4">{project.description}</p>
+                <div className="mt-auto">
+                  <GithubLink url={project.githubUrl} />
+                </div>
               </div>
+            </div>
+          ))}
+        </div>
 
-              <div className="p-6">
-                <div className="flex flex-wrap gap-2 mb-4">
-                  {project.tags.map((tag, i) => (
-                    <span
-                      key={i}
-                      className="px-2 py-1 text-xs font-medium border rounded-full bg-secondary text-secondary-foreground"
-                    >
-                      {tag}
-                    </span>
-                  ))}
-                </div>
-
-                <h3 className="text-xl font-semibold mb-1"> {project.title}</h3>
-                <p className="text-muted-foreground text-sm mb-4">
-                  {project.description}
-                </p>
-                <div className="flex justify-between items-center">
-                  <div className="flex space-x-3">
-                    {project.demoUrl && (
-                      <a
-                        href={project.demoUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-foreground/80 hover:text-primary transition-colors duration-300"
-                      >
-                        <ExternalLink size={20} />
-                      </a>
-                    )}
-                    {project.githubUrl && (
-                      <a
-                        href={project.githubUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="text-foreground/80 hover:text-primary transition-colors duration-300"
-                      >
-                        <Github size={20} />
-                      </a>
-                    )}
-                  </div>
-                </div>
+        <h3 className="text-2xl font-semibold mt-16 mb-6 text-center">
+          {t("otherProjectsTitle")}
+        </h3>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {others.map((project, i) => (
+            <div key={i} className="bg-card rounded-lg p-5 shadow-xs card-hover flex flex-col text-left">
+              <h4 className="font-semibold mb-1">{project.title}</h4>
+              <p className="text-muted-foreground text-sm mb-3">{project.description}</p>
+              <div className="mt-auto flex items-center justify-between">
+                <span className="text-xs text-muted-foreground">{project.tags.join(" · ")}</span>
+                <GithubLink url={project.githubUrl} />
               </div>
             </div>
           ))}
@@ -142,7 +122,7 @@ export const ProjectsSection = () => {
             href="https://github.com/leorossi08"
             rel="noopener noreferrer"
           >
-            {t('checkGithub')} <ArrowRight size={16} />
+            {t("checkGithub")} <ArrowRight size={16} />
           </a>
         </div>
       </div>

@@ -2,7 +2,10 @@ import { ArrowDown } from "lucide-react";
 import { useTranslation } from "react-i18next";
 
 export const HeroSection = () => {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const isPt = i18n.language && i18n.language.startsWith("pt");
+  const cvFile = isPt ? "/LeonardoRossi.pdf" : "/LeonardoRossi_english.pdf";
+  const cvDownloadName = isPt ? "LeonardoRossi.pdf" : "LeonardoRossi_English.pdf";
 
   return (
     <section
@@ -23,13 +26,36 @@ export const HeroSection = () => {
             </span>
           </h1>
 
-          <p className="text-lg md:text-xl text-muted-foreground max-2-2xl mx-auto opacity-0 animate-fade-in-delay-3">
+          <p className="text-xl md:text-2xl font-semibold opacity-0 animate-fade-in-delay-3">
+            {t('role')} <span className="text-primary">| {t('stackLine')}</span>
+          </p>
+
+          <p className="text-lg text-muted-foreground max-w-2xl mx-auto opacity-0 animate-fade-in-delay-3">
             {t('description')}
           </p>
 
-          <div className="pt-4 opacity-0 animate-fade-in-delay-4">
+          <p className="text-sm text-muted-foreground opacity-0 animate-fade-in-delay-3">
+            {t('openToWork')}
+          </p>
+
+          <div className="pt-4 flex flex-col sm:flex-row gap-4 justify-center opacity-0 animate-fade-in-delay-4">
             <a href="#projects" className="cosmic-button">
               {t('viewWork')}
+            </a>
+            <a
+              href={cvFile}
+              download={cvDownloadName}
+              className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+            >
+              {t('downloadCv')}
+            </a>
+            <a
+              href="https://www.linkedin.com/in/leo-rossi-dourado/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
+            >
+              LinkedIn
             </a>
           </div>
         </div>

@@ -53,7 +53,7 @@ const groups = [
   },
   {
     key: "frontend",
-    skills: [{ name: "React" }, { name: "JavaScript" }, { name: "HTML / CSS" }],
+    skills: [{ name: "React" }, { name: "JavaScript" }, { name: "HTML" }, { name: "CSS" }],
   },
 ];
 

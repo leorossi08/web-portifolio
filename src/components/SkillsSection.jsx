@@ -58,6 +58,7 @@ export const SkillsSection = () => {
             <button
               key={key}
               onClick={() => setActiveCategory(category)}
+              aria-pressed={activeCategory === category}
               className={cn(
                 "skills-filter-btn",
                 activeCategory === category && "skills-filter-btn--active"

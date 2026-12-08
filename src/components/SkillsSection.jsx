@@ -2,18 +2,21 @@ import { useTranslation } from "react-i18next";
 import "../styles/SkillsSection.css";
 
 // core: habilidades principais, mostradas com chip preenchido.
-// detail: serviços agrupados sob um mesmo item (ex.: AWS).
+// sub: serviços da AWS, em chip de contorno logo depois do chip AWS.
 const groups = [
   {
     key: "data",
     skills: [
       { name: "Python", core: true },
       { name: "SQL", core: true },
-      {
-        name: "AWS",
-        core: true,
-        detail: "S3 · Athena · Lake Formation · Glue · Lambda · EventBridge · SQS/SNS · CloudWatch",
-      },
+      { name: "AWS", core: true },
+      { name: "S3", sub: true },
+      { name: "Athena", sub: true },
+      { name: "Lake Formation", sub: true },
+      { name: "Glue", sub: true },
+      { name: "EventBridge", sub: true },
+      { name: "SQS/SNS", sub: true },
+      { name: "CloudWatch", sub: true },
       { name: "ETL/ELT" },
       { name: "PostgreSQL" },
       { name: "MySQL" },
@@ -27,6 +30,7 @@ const groups = [
       { name: "Spring Boot" },
       { name: "Django" },
       { name: "Apache Kafka" },
+      { name: "AWS Lambda" },
       { name: "Docker" },
       { name: "Kubernetes" },
       { name: "pytest / JUnit" },
@@ -64,10 +68,11 @@ export const SkillsSection = () => {
                 {group.skills.map((skill) => (
                   <li
                     key={skill.name}
-                    className={skill.core ? "skills-chip skills-chip--core" : "skills-chip"}
+                    className={
+                      skill.core ? "skills-chip skills-chip--core" : "skills-chip"
+                    }
                   >
-                    <span className="skills-chip-name">{skill.name}</span>
-                    {skill.detail && <span className="skills-chip-detail">{skill.detail}</span>}
+                    {skill.name}
                   </li>
                 ))}
               </ul>

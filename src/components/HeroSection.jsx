@@ -3,10 +3,9 @@ import { useTranslation } from "react-i18next";
 
 export const HeroSection = () => {
   const { t, i18n } = useTranslation();
-  const cvFile =
-    i18n.language && i18n.language.startsWith("pt")
-      ? "/LeonardoRossi.pdf"
-      : "/LeonardoRossi_english.pdf";
+  const isPt = i18n.language && i18n.language.startsWith("pt");
+  const cvFile = isPt ? "/LeonardoRossi.pdf" : "/LeonardoRossi_english.pdf";
+  const cvDownloadName = isPt ? "LeonardoRossi.pdf" : "LeonardoRossi_English.pdf";
 
   return (
     <section
@@ -45,7 +44,7 @@ export const HeroSection = () => {
             </a>
             <a
               href={cvFile}
-              download
+              download={cvDownloadName}
               className="px-6 py-2 rounded-full border border-primary text-primary hover:bg-primary/10 transition-colors duration-300"
             >
               {t('downloadCv')}

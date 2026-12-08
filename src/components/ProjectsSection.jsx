@@ -4,8 +4,7 @@ import { useTranslation } from "react-i18next";
 // Dados que não mudam com o idioma. A ordem segue a de "projectList" nos arquivos de tradução.
 const featuredData = [
   {
-    image: "/projects/fraud-architecture.png",
-    imageFit: "contain",
+    image: "/projects/fraud-detection.jpg",
     githubUrl: "https://github.com/leorossi08/atf-challenge-fraud-detection",
   },
   {
@@ -103,11 +102,9 @@ export const ProjectsSection = () => {
                     src={project.image}
                     alt={project.title}
                     loading="lazy"
-                    className={
-                      project.imageFit === "contain"
-                        ? "w-full bg-white object-contain p-2"
-                        : "w-full aspect-video object-cover transition-transform duration-500 group-hover:scale-105"
-                    }
+                    className={`w-full object-cover transition-transform duration-500 group-hover:scale-105 ${
+                      i === 0 ? "aspect-video md:aspect-[21/9]" : "aspect-video"
+                    }`}
                   />
                 </div>
               )}

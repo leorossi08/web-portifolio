@@ -6,7 +6,6 @@ const groups = [
     key: "data",
     skills: [
       { name: "Python" },
-      { name: "ETL/ELT" },
       { name: "scikit-learn" },
       { name: "Pandas" },
       { name: "PyTorch" },

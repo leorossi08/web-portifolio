@@ -6,9 +6,9 @@ export const ThemeToggle = () => {
   const [isDarkMode, setIsDarkMode] = useState(() => {
     if (typeof window !== 'undefined') {
       const storedTheme = localStorage.getItem("theme");
-      return storedTheme === "dark";
+      return storedTheme !== "light";
     }
-    return false;
+    return true;
   });
 
   useEffect(() => {

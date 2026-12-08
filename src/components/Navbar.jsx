@@ -30,7 +30,11 @@ export const Navbar = () => {
   }, []);
 
   return (
-    <nav className={cn("navbar", isScrolled && "navbar--scrolled")}>
+    <header>
+      <nav
+        className={cn("navbar", isScrolled && "navbar--scrolled")}
+        aria-label="Primary navigation"
+      >
       <div className="navbar-container">
         <a className="navbar-brand" href="#hero">
           <span className="navbar-brand-text text-glow">Léo Rossi</span>
@@ -54,6 +58,7 @@ export const Navbar = () => {
           onClick={() => setIsMenuOpen((prev) => !prev)}
           className="navbar-menu-toggle"
           aria-label={isMenuOpen ? "Close Menu" : "Open Menu"}
+          aria-expanded={isMenuOpen}
         >
           {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
@@ -83,6 +88,7 @@ export const Navbar = () => {
           </div>
         </div>
       </div>
-    </nav>
+      </nav>
+    </header>
   );
 };

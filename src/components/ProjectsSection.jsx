@@ -51,16 +51,16 @@ const Tags = ({ tags }) => (
   </div>
 );
 
-const GithubLink = ({ url }) =>
+const GithubLink = ({ url, title }) =>
   url ? (
     <a
       href={url}
       target="_blank"
       rel="noopener noreferrer"
-      aria-label="GitHub"
+      aria-label={`${title} — GitHub`}
       className="projects-github-link"
     >
-      <Github size={20} />
+      <Github size={20} aria-hidden="true" />
     </a>
   ) : null;
 
@@ -85,7 +85,7 @@ export const ProjectsSection = () => {
 
         <div className="projects-featured-grid">
           {featured.map((project, i) => (
-            <div
+            <article
               key={i}
               className={cn(
                 "projects-card card-hover",
@@ -98,6 +98,7 @@ export const ProjectsSection = () => {
                     src={project.image}
                     alt={project.title}
                     loading="lazy"
+                    decoding="async"
                     className={cn(
                       "projects-image",
                       i === 0 && "projects-image--lead"
@@ -110,23 +111,24 @@ export const ProjectsSection = () => {
                 <h3 className="projects-card-title">{project.title}</h3>
                 <p className="projects-card-desc">{project.description}</p>
                 <div className="projects-card-footer">
-                  <GithubLink url={project.githubUrl} />
+                  <GithubLink url={project.githubUrl} title={project.title} />
                 </div>
               </div>
-            </div>
+            </article>
           ))}
         </div>
 
         <h3 className="projects-other-title">{t("otherProjectsTitle")}</h3>
         <div className="projects-other-grid">
           {others.map((project, i) => (
-            <div key={i} className="projects-other-card card-hover">
+            <article key={i} className="projects-other-card card-hover">
               {project.image && (
                 <div className="projects-image-wrap">
                   <img
                     src={project.image}
                     alt={project.title}
                     loading="lazy"
+                    decoding="async"
                     className="projects-image"
                   />
                 </div>
@@ -138,10 +140,10 @@ export const ProjectsSection = () => {
                   <span className="projects-other-tags">
                     {project.tags.join(" · ")}
                   </span>
-                  <GithubLink url={project.githubUrl} />
+                  <GithubLink url={project.githubUrl} title={project.title} />
                 </div>
               </div>
-            </div>
+            </article>
           ))}
         </div>
 

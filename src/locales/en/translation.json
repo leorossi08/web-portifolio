@@ -15,7 +15,7 @@
   "scroll": "Scroll",
   "stats": [
     { "value": "<3 min", "before": "before: 9 min", "label": "run time of data flows at BTG, a 67% reduction" },
-    { "value": "9 services", "label": "of AWS, from Lambda and S3 to CloudWatch" },
+    { "value": "~90 h/month", "label": "of efficiency gained per user on the Smart Trading Portal" },
     { "value": "R² > 0.95", "label": "on the anomaly detection models at Hyundai" },
     { "value": "73%", "before": "before: 53%", "label": "fraud recall in the ATF case, out-of-time validation" }
   ],
@@ -70,7 +70,7 @@
     },
     {
       "title": "Smart Trading Portal",
-      "description": "Internal portal built with React and FastAPI where traders log operations, configure prompts and select AI models. It combines trade records, live market data and uploaded charts to generate report analyses.",
+      "description": "Internal portal built with React and FastAPI where traders log operations, configure prompts and select AI models. It combines trade records, live market data and uploaded charts to generate report analyses. It adds about 90 hours per month of efficiency per user.",
       "tags": ["React", "FastAPI", "AI", "LLMs"]
     },
     {

@@ -56,10 +56,3 @@
   line-height: 1.4;
 }
 
-.skills-chip--core {
-  background-color: hsl(var(--primary));
-  border-color: hsl(var(--primary));
-  color: hsl(var(--primary-foreground));
-  font-weight: 600;
-  text-align: left;
-}

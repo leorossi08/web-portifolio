@@ -1,18 +1,16 @@
 import { useTranslation } from "react-i18next";
 import "../styles/SkillsSection.css";
 
-// core: habilidades principais, mostradas com chip preenchido.
-// sub: serviços da AWS, em chip de contorno logo depois do chip AWS.
 const groups = [
   {
     key: "data",
     skills: [
-      { name: "Python", core: true },
-      { name: "SQL", core: true },
-      { name: "AWS", core: true },
-      { name: "S3", sub: true },
-      { name: "Athena", sub: true },
-      { name: "Lake Formation", sub: true },
+      { name: "Python" },
+      { name: "SQL" },
+      { name: "AWS" },
+      { name: "S3" },
+      { name: "Athena" },
+      { name: "Lake Formation" },
       { name: "ETL/ELT" },
       { name: "PostgreSQL" },
       { name: "MySQL" },
@@ -68,9 +66,7 @@ export const SkillsSection = () => {
                 {group.skills.map((skill) => (
                   <li
                     key={skill.name}
-                    className={
-                      skill.core ? "skills-chip skills-chip--core" : "skills-chip"
-                    }
+                    className="skills-chip"
                   >
                     {skill.name}
                   </li>

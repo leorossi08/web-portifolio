@@ -107,6 +107,10 @@
     scroll-behavior: smooth;
   }
 
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+
   body {
     background-color: hsl(var(--background));
     color: hsl(var(--foreground));

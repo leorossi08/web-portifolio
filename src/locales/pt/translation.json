@@ -15,7 +15,7 @@
   "scroll": "Role para baixo",
   "stats": [
     { "value": "<3 min", "before": "antes: 9 min", "label": "tempo dos fluxos de dados no BTG, redução de 67%" },
-    { "value": "~90 h/mês", "label": "de conferência manual a menos por usuário na plataforma de conciliação" },
+    { "value": "9 serviços", "label": "da AWS, de Lambda e S3 a CloudWatch" },
     { "value": "R² > 0,95", "label": "nos modelos de detecção de anomalias da Hyundai" },
     { "value": "73%", "before": "antes: 53%", "label": "recall de fraude no caso ATF, em validação fora do tempo" }
   ],
@@ -70,8 +70,8 @@
     },
     {
       "title": "Smart Trading Portal",
-      "description": "Aplicação interna que cruza dados de mercado com registros operacionais no MySQL e no S3. Substituiu conferências manuais e economiza cerca de 90 horas por mês por usuário.",
-      "tags": ["Python", "FastAPI", "React", "MySQL", "S3", "Docker", "Kubernetes"]
+      "description": "Portal interno com React e FastAPI onde traders registram operações, configuram prompts e escolhem modelos de IA. Cruza dados das operações, cotações em tempo real e gráficos enviados para gerar análises de relatório.",
+      "tags": ["React", "FastAPI", "IA", "LLMs"]
     },
     {
       "title": "Quest Board (desafio técnico da Taqtile)",
